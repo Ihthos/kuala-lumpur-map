@@ -12,7 +12,7 @@ const categories = [
   {id:'transport', label:'Transport', color:'#6b7074'},
   {id:'other', label:'Other', color:'#879184'}
 ];
-let map, places = [], markers = [], activePopup, category = 'all', filteredPlaces=[];
+let map, places = [], markers = [], activePopup, openPlaceRef=null, category = 'all', filteredPlaces=[];
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => {
   const node = document.createElement(tag);
@@ -25,7 +25,7 @@ const getCategory = id => categories.find(item => item.id === id) || categories.
 const hasPin = place => Number.isFinite(place.lat) && Number.isFinite(place.lng);
 
 function showCity() {
-  gpsFollowing=false; activePopup?.remove(); closeMenu();
+  gpsFollowing=false; activePopup?.remove();
   map?.fitBounds(cityBounds,{padding:12, duration:650, pitch:0, bearing:0});
 }
 function renderCategories() {
@@ -99,16 +99,19 @@ function openPlace(place){
     }
     return;
   }
-  closeMenu(); gpsFollowing=false;
+  if(matchMedia('(max-width:690px)').matches) closeMenu();
+  gpsFollowing=false; openPlaceRef=place;
   map.flyTo({center:[place.lng,place.lat],zoom:Math.max(map.getZoom(),16),duration:600});
   activePopup=new maplibregl.Popup({offset:18, maxWidth:'300px'}).setLngLat([place.lng,place.lat]).setDOMContent(detailContent(place)).addTo(map);
+  activePopup.on('close',()=>{if(openPlaceRef===place)openPlaceRef=null;});
 }
-function renderPlaces() {
+function renderPlaces(keepPopup=false) {
   const query=$('search').value.trim().toLowerCase();
   const filtered=places.filter(p=>(category==='all'||getCategory(p.category).id===category)&&[p.name,p.description,p.descriptionMs,p.address,p.type,placeType(p),t(p.category),getCategory(p.category).label].some(v=>String(v||'').toLowerCase().includes(query)));
   $('place-count').textContent=filtered.length+' '+t(filtered.length===1?'place':'places');
-  activePopup?.remove();
+  if(!keepPopup)activePopup?.remove();
   filteredPlaces=filtered;renderMarkers();
+  if(keepPopup&&activePopup&&openPlaceRef&&hasPin(openPlaceRef))activePopup.setDOMContent(detailContent(openPlaceRef));
   const results=$('results');results.replaceChildren();
   if(!filtered.length){
     const empty=el('div','empty');
@@ -213,8 +216,10 @@ function applyLanguage(){
   $('menu-toggle').setAttribute('aria-label',t('openMenu'));$('menu-close').setAttribute('aria-label',t('closeMenu'));
   $('categories').setAttribute('aria-label',t('filters'));
   $('fit-city').setAttribute('aria-label',t('fullCity'));$('locate-map').setAttribute('aria-label',t('myLocation'));
-  $('language-toggle').textContent=language==='en'?'🇲🇾 BM':'🇬🇧 EN';
-  renderCategories();renderPlaces();updateGpsUi();renderRoute();
+  $('language-toggle').textContent=language==='en'?'BM':'EN';
+  $('language-toggle').setAttribute('aria-label',language==='en'?'Tukar ke Bahasa Melayu':'Switch to English');
+  $('language-toggle').title=language==='en'?'Bahasa Melayu':'English';
+  renderCategories();renderPlaces(true);updateGpsUi();renderRoute();
 }
 function styleMap(style){
   style.layers=style.layers.filter(layer=>layer['source-layer']!=='poi'&&layer['source-layer']!=='aerodrome_label'&&layer.id!=='building-3d');
@@ -235,6 +240,7 @@ async function init(){
   $('refresh-route').addEventListener('click',()=>fetchRoute(true));
   $('clear-route').addEventListener('click',clearRoute);
   $('language-toggle').addEventListener('click',()=>{language=language==='en'?'ms':'en';try{localStorage.setItem('kl-language',language);}catch{}applyLanguage();});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'){activePopup?.remove();closeMenu();}});
   setMenu(!matchMedia('(max-width:690px)').matches);applyLanguage();
   try{
     const [style,boundary,data]=await Promise.all([checkedJSON('https://tiles.openfreemap.org/styles/liberty'),checkedJSON('./boundary.geojson'),checkedJSON('./places.json')]);
