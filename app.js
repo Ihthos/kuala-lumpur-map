@@ -12,7 +12,7 @@ const categories = [
   {id:'transport', label:'Transport', color:'#6b7074'},
   {id:'other', label:'Other', color:'#879184'}
 ];
-let map, places = [], markers = [], activePopup, openPlaceRef=null, category = 'all', filteredPlaces=[];
+let map, places = [], markers = [], activePopup, openPlaceRef=null, category = 'all', subcategory = 'all', filteredPlaces=[];
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => {
   const node = document.createElement(tag);
@@ -23,6 +23,57 @@ const el = (tag, cls, text) => {
 const message = text => $('map-message').textContent = text;
 const getCategory = id => categories.find(item => item.id === id) || categories.at(-1);
 const hasPin = place => Number.isFinite(place.lat) && Number.isFinite(place.lng);
+const hay = place => `${place.type || ''} ${place.name || ''} ${place.description || ''}`.toLowerCase();
+const subcategoryDefs = {
+  food: [
+    {id:'dessert', emoji:'🍨', en:'Dessert', ms:'Pencuci mulut', test:p=>/dessert|ice cream|soft serve|quesillo|kunafa|pudding|patisserie/i.test(hay(p))},
+    {id:'cafe', emoji:'☕', en:'Cafés', ms:'Kafe', test:p=>/cafe|coffee|tea house|bakery|boulangerie|kopitiam/i.test(hay(p))},
+    {id:'dinner', emoji:'🍽️', en:'Lunch & dinner', ms:'Makan tengah hari & malam', test:p=>/restaurant|dining/i.test(p.type||'')},
+    {id:'street', emoji:'🌯', en:'Street food', ms:'Makanan jalanan', test:p=>/street food|food street|snack|kiosk/i.test(hay(p))},
+    {id:'noodles', emoji:'🍜', en:'Noodles', ms:'Mi', test:p=>/noodle|mee tarik|hokkien|ramen|laksa|\bmee\b/i.test(hay(p))},
+    {id:'seafood', emoji:'🐟', en:'Seafood', ms:'Makanan laut', test:p=>/seafood|grill fish|\bfish\b|prawn|crab|oyster|squid/i.test(hay(p))},
+    {id:'grill', emoji:'🥩', en:'Grill & steak', ms:'Panggang & stik', test:p=>/grill|steak|bbq|barbecue|wagyu/i.test(hay(p))},
+    {id:'buffet', emoji:'🍱', en:'Buffet', ms:'Bufet', test:p=>/buffet|shabu|sukiyaki/i.test(hay(p))},
+    {id:'indian', emoji:'🍛', en:'Indian', ms:'India', test:p=>/indian|curry|nasi kandar|biryani/i.test(hay(p))}
+  ],
+  sights: [
+    {id:'temple', emoji:'🛕', en:'Temples', ms:'Kuil', test:p=>/temple/i.test(p.type||'')},
+    {id:'mosque', emoji:'🕌', en:'Mosques', ms:'Masjid', test:p=>/mosque/i.test(p.type||'')},
+    {id:'museum', emoji:'🏛️', en:'Museums', ms:'Muzium', test:p=>/museum/i.test(p.type||'')},
+    {id:'landmark', emoji:'🗼', en:'Landmarks', ms:'Mercu tanda', test:p=>/landmark|tower|observation|historic/i.test(p.type||'')},
+    {id:'district', emoji:'🏙️', en:'Districts', ms:'Kawasan', test:p=>/district|neighborhood|crossing/i.test(p.type||'')},
+    {id:'bridge', emoji:'🌉', en:'Bridges', ms:'Jambatan', test:p=>/bridge/i.test(p.type||'')},
+    {id:'arts', emoji:'🎨', en:'Arts & culture', ms:'Seni & budaya', test:p=>/arts|street art|culture/i.test(p.type||'')}
+  ],
+  shopping: [
+    {id:'mall', emoji:'🛍️', en:'Malls', ms:'Pusat beli-belah', test:p=>/shopping/i.test(p.type||'')&&!/market|souvenir|bookshop|perfume|batik/i.test(hay(p))},
+    {id:'market', emoji:'🧺', en:'Markets', ms:'Pasar', test:p=>/market/i.test(p.type||'')},
+    {id:'souvenir', emoji:'🎁', en:'Souvenirs & batik', ms:'Cenderamata & batik', test:p=>/souvenir|batik|craft/i.test(hay(p))},
+    {id:'bookshop', emoji:'📚', en:'Bookshops', ms:'Kedai buku', test:p=>/bookshop/i.test(hay(p))},
+    {id:'perfume', emoji:'🧴', en:'Perfume', ms:'Minyak wangi', test:p=>/perfume/i.test(hay(p))}
+  ],
+  fun: [
+    {id:'immersive', emoji:'🎭', en:'Immersive', ms:'Imersif', test:p=>/immersive|attraction/i.test(p.type||'')},
+    {id:'spa', emoji:'💆', en:'Spas', ms:'Spa', test:p=>/spa/i.test(p.type||'')}
+  ],
+  nature: [
+    {id:'park', emoji:'🌳', en:'Parks', ms:'Taman', test:p=>/park|nature|canopy|garden/i.test(p.type||'')},
+    {id:'waterfront', emoji:'🌊', en:'Waterfront', ms:'Tebing air', test:p=>/waterfront|river/i.test(p.type||'')}
+  ],
+  nightlife: [
+    {id:'bar', emoji:'🍸', en:'Bars', ms:'Bar', test:p=>/bar|cocktail/i.test(hay(p))},
+    {id:'rooftop', emoji:'🌃', en:'Rooftops', ms:'Bumbung', test:p=>/rooftop/i.test(hay(p))},
+    {id:'dining', emoji:'🍽️', en:'Dining', ms:'Makan malam', test:p=>/dining|nightlife/i.test(p.type||'')}
+  ],
+  stay: [
+    {id:'hotel', emoji:'🏨', en:'Hotels', ms:'Hotel', test:p=>/accommodation|hotel/i.test(hay(p))}
+  ],
+  transport: [
+    {id:'station', emoji:'🚆', en:'Stations', ms:'Stesen', test:p=>/transport|station|train/i.test(hay(p))}
+  ]
+};
+const subDefsFor = cat => subcategoryDefs[cat] || [];
+const subLabel = def => language === 'ms' ? def.ms : def.en;
 
 function showCity() {
   gpsFollowing=false; activePopup?.remove();
@@ -39,9 +90,35 @@ function renderCategories() {
     const count = item.id==='all' ? places.length : places.filter(p=>getCategory(p.category).id===item.id).length;
     dot.className='category-emoji'; dot.textContent=categoryEmoji(item.id);
     button.append(dot,document.createTextNode(t(item.id) + (count ? ' · '+count : '')));
-    button.addEventListener('click',()=>{category=item.id;renderCategories();renderPlaces();});
+    button.addEventListener('click',()=>{category=item.id;subcategory='all';renderCategories();renderPlaces();});
     return button;
   }));
+  renderSubcategories();
+}
+function renderSubcategories(){
+  const host=$('subcategories');
+  if(!host)return;
+  if(category==='all'||!subDefsFor(category).length){
+    host.hidden=true;host.replaceChildren();return;
+  }
+  const catPlaces=places.filter(p=>getCategory(p.category).id===category);
+  const available=subDefsFor(category).map(def=>({def,count:catPlaces.filter(p=>def.test(p)).length})).filter(row=>row.count>0);
+  if(available.length<2){
+    host.hidden=true;host.replaceChildren();subcategory='all';return;
+  }
+  if(!available.some(row=>row.def.id===subcategory))subcategory='all';
+  const makeChip=(emoji,label,count,active,onClick)=>{
+    const button=el('button','chip');button.type='button';
+    button.setAttribute('aria-pressed',String(active));
+    button.append(el('span','category-emoji',emoji),document.createTextNode(label+(count?' · '+count:'')));
+    button.addEventListener('click',onClick);
+    return button;
+  };
+  host.replaceChildren(
+    makeChip(categoryEmoji(category),t('all'),catPlaces.length,subcategory==='all',()=>{subcategory='all';renderSubcategories();renderPlaces();}),
+    ...available.map(({def,count})=>makeChip(def.emoji,subLabel(def),count,subcategory===def.id,()=>{subcategory=def.id;renderSubcategories();renderPlaces();}))
+  );
+  host.hidden=false;
 }
 function externalLink(text, url) {
   if (!url || !/^https:\/\//i.test(url)) return null;
@@ -108,7 +185,8 @@ function openPlace(place){
 }
 function renderPlaces(keepPopup=false) {
   const query=$('search').value.trim().toLowerCase();
-  const filtered=places.filter(p=>(category==='all'||getCategory(p.category).id===category)&&[p.name,p.description,p.descriptionMs,p.address,p.type,placeType(p),t(p.category),getCategory(p.category).label].some(v=>String(v||'').toLowerCase().includes(query)));
+  const subDef=subDefsFor(category).find(def=>def.id===subcategory);
+  const filtered=places.filter(p=>(category==='all'||getCategory(p.category).id===category)&&(!subDef||subDef.test(p))&&[p.name,p.description,p.descriptionMs,p.address,p.type,placeType(p),t(p.category),getCategory(p.category).label].some(v=>String(v||'').toLowerCase().includes(query)));
   $('place-count').textContent=filtered.length+' '+t(filtered.length===1?'place':'places');
   if(!keepPopup)activePopup?.remove();
   filteredPlaces=filtered;renderMarkers();
@@ -166,40 +244,60 @@ function placeEmoji(place){
 function renderMarkers(){
   markers.forEach(marker=>marker.remove());markers=[];
   if(!map||!map.getSource('city-boundary'))return;
-  const groups=[];
-  for(const place of filteredPlaces.filter(hasPin)){
-    const point=map.project([place.lng,place.lat]);
-    const group=groups.find(g=>Math.hypot(g.point.x-point.x,g.point.y-point.y)<42);
-    if(group)group.places.push(place);else groups.push({point,places:[place]});
+  const zoom=map.getZoom(),pinned=filteredPlaces.filter(hasPin),groups=[];
+  if(zoom>=16){
+    const byCoord=new Map();
+    pinned.forEach(place=>{
+      const key=place.lat.toFixed(6)+','+place.lng.toFixed(6);
+      if(!byCoord.has(key))byCoord.set(key,[]);
+      byCoord.get(key).push(place);
+    });
+    byCoord.forEach(list=>groups.push({places:list}));
+  }else{
+    for(const place of pinned){
+      const point=map.project([place.lng,place.lat]);
+      const group=groups.find(g=>Math.hypot(g.point.x-point.x,g.point.y-point.y)<42);
+      if(group)group.places.push(place);else groups.push({point,places:[place]});
+    }
   }
-  groups.forEach(({places:group})=>{
+  const addPin=(place,lngLat,fanned=false)=>{
+    const markerElement=el('button','place-marker');markerElement.type='button';
+    if(fanned)markerElement.classList.add('fan-marker');
+    markerElement.append(el('span','marker-emoji',placeEmoji(place)));
+    markerElement.setAttribute('aria-label',place.name);markerElement.title=place.name;
+    const marker=new maplibregl.Marker({element:markerElement}).setLngLat(lngLat).addTo(map);
+    markers.push(marker);
+    markerElement.addEventListener('click',event=>{event.stopPropagation();openPlace(place);});
+  };
+  groups.forEach(({places:group,point})=>{
     const first=group[0];
-    const same=group.every(p=>p.lat===first.lat&&p.lng===first.lng);
-    const center=group.reduce((sum,p)=>[sum[0]+p.lng/group.length,sum[1]+p.lat/group.length],[0,0]);
+    if(group.length>1&&zoom>=16){
+      const centerPx=map.project([first.lng,first.lat]);
+      const radius=Math.min(42,18+group.length*3);
+      group.forEach((place,index)=>{
+        const angle=-Math.PI/2+index*2*Math.PI/group.length;
+        addPin(place,map.unproject([centerPx.x+Math.cos(angle)*radius,centerPx.y+Math.sin(angle)*radius]),true);
+      });
+      return;
+    }
+    const center=point?map.unproject([point.x,point.y]):[first.lng,first.lat];
+    if(group.length===1){addPin(first,center);return;}
     const markerElement=el('button','place-marker');
     markerElement.type='button';
     const emojiCounts=new Map();
     group.forEach(place=>{const emoji=placeEmoji(place);emojiCounts.set(emoji,(emojiCounts.get(emoji)||0)+1);});
     const emoji=[...emojiCounts].sort((a,b)=>b[1]-a[1])[0][0];
     markerElement.append(el('span','marker-emoji',emoji));
-    if(group.length>1){markerElement.classList.add('group-marker');markerElement.append(el('span','marker-count',String(group.length)));}
-    markerElement.setAttribute('aria-label',group.length>1?group.length+' '+t(same?'atLocation':'nearby'):first.name);
+    markerElement.classList.add('group-marker');markerElement.append(el('span','marker-count',String(group.length)));
+    markerElement.setAttribute('aria-label',group.length+' '+t('nearby'));markerElement.title=t('choosePlace');
     const marker=new maplibregl.Marker({element:markerElement}).setLngLat(center).addTo(map);
     markers.push(marker);
     markerElement.addEventListener('click',event=>{
       event.stopPropagation();
-      if(group.length===1){openPlace(first);return;}
-      activePopup?.remove();closeMenu();
-      if(!same&&map.getZoom()<16){
-        gpsFollowing=false;map.flyTo({center,zoom:Math.min(16,map.getZoom()+2),duration:450});return;
-      }
-      const panel=el('div','group-popup');
-      panel.append(el('strong','',group.length+' '+t(same?'atLocation':'nearby')));
-      group.forEach(place=>{
-        const button=el('button','place-row',placeEmoji(place)+' '+place.name);
-        button.type='button';button.addEventListener('click',()=>openPlace(place));panel.append(button);
-      });
-      activePopup=new maplibregl.Popup({offset:18,maxWidth:'300px'}).setLngLat(center).setDOMContent(panel).addTo(map);
+      activePopup?.remove();
+      if(matchMedia('(max-width:690px)').matches)closeMenu();
+      gpsFollowing=false;
+      map.flyTo({center,zoom:16.5,duration:550});
     });
   });
 }
