@@ -12,7 +12,7 @@ const categories = [
   {id:'transport', label:'Transport', color:'#6b7074'},
   {id:'other', label:'Other', color:'#879184'}
 ];
-let map, places = [], markers = [], activePopup, openPlaceRef=null, category = 'all', subcategory = 'all', filteredPlaces=[];
+let map, places = [], markers = [], activePopup, openPlaceRef=null, category = 'all', subcategory = 'all', priceFilter = 'all', filteredPlaces=[];
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => {
   const node = document.createElement(tag);
@@ -79,7 +79,7 @@ const subcategoryDefs = {
     {id:'perfume', emoji:'🧴', en:'Perfume', ms:'Minyak wangi', test:p=>/perfume/i.test(hay(p))}
   ],
   fun: [
-    {id:'immersive', emoji:'🎭', en:'Immersive', ms:'Imersif', test:p=>/immersive|attraction/i.test(p.type||'')},
+    {id:'attractions', emoji:'🎡', en:'Attractions', ms:'Tarikan', test:p=>/immersive|attraction|aquarium|theme park|bird park|science/i.test(p.type||'')},
     {id:'spa', emoji:'💆', en:'Spas', ms:'Spa', test:p=>/spa/i.test(p.type||'')}
   ],
   nature: [
@@ -100,6 +100,11 @@ const subcategoryDefs = {
 };
 const subDefsFor = cat => subcategoryDefs[cat] || [];
 const subLabel = def => language === 'ms' ? def.ms : def.en;
+const matchesSub = place => {
+  if(subcategory==='all')return true;
+  const def=subDefsFor(category).find(item=>item.id===subcategory);
+  return !def||def.test(place);
+};
 
 function showCity() {
   gpsFollowing=false; activePopup?.remove();
@@ -116,10 +121,11 @@ function renderCategories() {
     const count = item.id==='all' ? places.length : places.filter(p=>getCategory(p.category).id===item.id).length;
     dot.className='category-emoji'; dot.textContent=categoryEmoji(item.id);
     button.append(dot,document.createTextNode(t(item.id) + (count ? ' · '+count : '')));
-    button.addEventListener('click',()=>{category=item.id;subcategory='all';renderCategories();renderPlaces();});
+    button.addEventListener('click',()=>{category=item.id;subcategory='all';priceFilter='all';renderCategories();renderPlaces();});
     return button;
   }));
   renderSubcategories();
+  renderPriceFilters();
 }
 function renderSubcategories(){
   const host=$('subcategories');
@@ -141,8 +147,28 @@ function renderSubcategories(){
     return button;
   };
   host.replaceChildren(
-    makeChip(categoryEmoji(category),t('all'),catPlaces.length,subcategory==='all',()=>{subcategory='all';renderSubcategories();renderPlaces();}),
-    ...available.map(({def,count})=>makeChip(def.emoji,subLabel(def),count,subcategory===def.id,()=>{subcategory=def.id;renderSubcategories();renderPlaces();}))
+    makeChip(categoryEmoji(category),t('all'),catPlaces.length,subcategory==='all',()=>{subcategory='all';renderSubcategories();renderPriceFilters();renderPlaces();}),
+    ...available.map(({def,count})=>makeChip(def.emoji,subLabel(def),count,subcategory===def.id,()=>{subcategory=def.id;renderSubcategories();renderPriceFilters();renderPlaces();}))
+  );
+  host.hidden=false;
+}
+function renderPriceFilters(){
+  const host=$('pricefilters');
+  if(!host)return;
+  const base=places.filter(place=>(category==='all'||getCategory(place.category).id===category)&&matchesSub(place));
+  const levels=[0,1,2,3,4].map(level=>({level,count:base.filter(place=>place.priceLevel===level).length})).filter(row=>row.count>0);
+  if(levels.length<2){host.hidden=true;host.replaceChildren();priceFilter='all';return;}
+  if(priceFilter!=='all'&&!levels.some(row=>String(row.level)===priceFilter))priceFilter='all';
+  const makePriceChip=(level,label,count,active,onClick)=>{
+    const button=el('button','chip');button.type='button';
+    button.setAttribute('aria-pressed',String(active));
+    button.append(el('span','price-dot'+(level===null?'':' p'+level)),document.createTextNode(label+(count?' · '+count:'')));
+    button.addEventListener('click',onClick);
+    return button;
+  };
+  host.replaceChildren(
+    makePriceChip(null,t('priceAny'),base.length,priceFilter==='all',()=>{priceFilter='all';renderPriceFilters();renderPlaces();}),
+    ...levels.map(({level,count})=>makePriceChip(level,level===0?t('free'):t(priceLevelKeys[level]),count,String(level)===priceFilter,()=>{priceFilter=String(level);renderPriceFilters();renderPlaces();}))
   );
   host.hidden=false;
 }
@@ -212,8 +238,7 @@ function openPlace(place){
 }
 function renderPlaces(keepPopup=false) {
   const query=$('search').value.trim().toLowerCase();
-  const subDef=subDefsFor(category).find(def=>def.id===subcategory);
-  const filtered=places.filter(p=>(category==='all'||getCategory(p.category).id===category)&&(!subDef||subDef.test(p))&&[p.name,p.description,p.descriptionMs,p.address,p.type,placeType(p),t(p.category),getCategory(p.category).label].some(v=>String(v||'').toLowerCase().includes(query)));
+  const filtered=places.filter(p=>(category==='all'||getCategory(p.category).id===category)&&matchesSub(p)&&(priceFilter==='all'||String(p.priceLevel)===priceFilter)&&[p.name,p.description,p.descriptionMs,p.address,p.type,placeType(p),t(p.category),getCategory(p.category).label].some(v=>String(v||'').toLowerCase().includes(query)));
   $('place-count').textContent=filtered.length+' '+t(filtered.length===1?'place':'places');
   if(!keepPopup)activePopup?.remove();
   filteredPlaces=filtered;renderMarkers();
@@ -240,6 +265,10 @@ function categoryEmoji(id){
 function placeEmoji(place){
   const type=(place.type||'').toLowerCase(),name=place.name.toLowerCase();
   if(place.category==='food'){
+    if(/aquarium/.test(type))return '🐠';
+    if(/theme park/.test(type))return '🎢';
+    if(/bird park/.test(type))return '🦜';
+    if(/science/.test(type))return '🔬';
     if(/nasi lemak/.test(type+' '+name))return '🍚';
     if(/dim sum/.test(type+' '+name))return '🥟';
     if(/porridge/.test(type+' '+name))return '🥣';
@@ -356,6 +385,7 @@ function applyLanguage(){
   $('search').placeholder=t('search');$('search').setAttribute('aria-label',t('search'));
   $('menu-toggle').setAttribute('aria-label',t('openMenu'));$('menu-close').setAttribute('aria-label',t('closeMenu'));
   $('categories').setAttribute('aria-label',t('filters'));
+  $('pricefilters').setAttribute('aria-label',t('priceFilters'));
   $('fit-city').setAttribute('aria-label',t('fullCity'));$('locate-map').setAttribute('aria-label',t('myLocation'));
   $('language-toggle').textContent=language==='en'?'BM':'EN';
   $('language-toggle').setAttribute('aria-label',language==='en'?'Tukar ke Bahasa Melayu':'Switch to English');
