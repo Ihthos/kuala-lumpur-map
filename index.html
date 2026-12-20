@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f6f0">
+  <title>Kuala Lumpur • My City Map</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.15.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.15.0/dist/maplibre-gl.js"></script>
+  <script defer src="./language.js"></script>
+  <script defer src="./navigation.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main class="layout">
+    <section class="map-wrap" aria-label="Interactive Kuala Lumpur city map">
+      <div id="map"></div>
+      <button id="menu-toggle" class="floating menu-toggle" aria-label="Open places menu" aria-expanded="false" aria-controls="places-panel"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span data-i18n="placesMenu">Places</span></button>
+      <div class="map-tag"><span class="tag-dot"></span> KUALA LUMPUR <span class="tag-detail" data-i18n="cityBoundary">City boundary</span></div>
+      <div class="map-actions"><button id="fit-city" title="Show entire city" aria-label="Show entire city"><svg viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4M9 9h6v6H9z"/></svg><span data-i18n="fullCity">Full city</span></button><button id="locate-map" title="Track my location" aria-label="Track my location"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg><span data-i18n="myLocation">My location</span></button><button id="gps-stop" hidden><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1"/></svg><span data-i18n="stopGps">Stop GPS</span></button><button id="language-toggle" class="language-button" aria-label="Change language">EN / BM</button></div>
+      <div id="gps-badge" class="gps-badge floating" hidden role="status"></div>
+      <section class="route-card floating" id="route-card" hidden aria-live="polite"><div><strong id="route-name"></strong><p id="route-summary"></p></div><div class="route-actions"><button id="refresh-route" data-i18n="refreshRoute">Refresh route</button><button id="clear-route" data-i18n="clearRoute">End route</button></div></section>
+      <div id="map-message" class="map-message" role="status">Loading street map…</div>
+    </section>
+    <aside class="sidebar" id="places-panel" aria-label="Your places">
+      <header class="brand">
+        <div class="brand-mark" aria-hidden="true">KL</div>
+        <div class="brand-title"><p class="eyebrow" data-i18n="myCityMap">MY CITY MAP</p><h1>Kuala Lumpur</h1><p class="region">Malaysia</p></div>
+        <button id="menu-close" class="icon-button" aria-label="Close places menu">×</button>
+      </header>
+      <section class="browse">
+        <div class="section-heading"><h2 data-i18n="explore">Explore</h2><span id="place-count">0 places</span></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search your places" aria-label="Search your places"></label>
+        <div class="categories" id="categories" aria-label="Filter by category"></div>
+      </section>
+      <section class="results" id="results" aria-live="polite"></section>
+      <footer class="sidebar-footer"><span class="status-dot"></span><span id="location-status" role="status">Location off</span><button id="location-toggle" class="text-button" type="button">Enable</button></footer>
+    </aside>
+  </main>
+</body>
+</html>

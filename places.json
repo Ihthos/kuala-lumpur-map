@@ -1,0 +1,2366 @@
+[
+  {
+    "id": "MY-001",
+    "name": "Petronas Twin Towers",
+    "category": "sights",
+    "type": "Landmark",
+    "lat": 3.1578,
+    "lng": 101.7117,
+    "description": "Skyline, observation deck and night photos; several clips show it incidentally.",
+    "address": "Lower Ground (Concourse) Level, Petronas Twin Towers, Kuala Lumpur City Centre, 50088 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Petronas%20Twin%20Towers%2C%20Lower%20Ground%20%28Concourse%29%20Level%2C%20Petronas%20Twin%20Towers%2C%20Kuala%20Lumpur%20City%20Centre%2C%2050088%20Kuala%20Lumpur",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Petronas_Towers",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulmd-le-meridien-kuala-lumpur/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/DSbrqttCfJz/",
+      "https://www.instagram.com/reel/Dd1i5l0NKR9/",
+      "https://www.instagram.com/reel/DeNJZdXMRmW/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/DehuQ-BTo-o/",
+      "https://www.instagram.com/reel/Db_HhLaMAxv/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/DhGAgqUTL9M/",
+      "https://www.instagram.com/reel/DdWEPRltHCh/",
+      "https://www.instagram.com/reel/DewtPdxScnm/",
+      "https://www.instagram.com/reel/Dfph4VztsI4/",
+      "https://www.instagram.com/reel/Det0a2DBcZg/",
+      "https://www.instagram.com/reel/DgnRqapyksr/"
+    ],
+    "reelNumbers": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      11,
+      12,
+      13,
+      15,
+      18,
+      38,
+      40,
+      20
+    ],
+    "descriptionMs": "Pemandangan latar langit, dek tinjau dan foto malam; turut kelihatan secara kebetulan dalam beberapa klip.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-002",
+    "name": "KLCC Park and Lake Symphony",
+    "category": "nature",
+    "type": "Park / fountain",
+    "lat": 3.155647,
+    "lng": 101.714997,
+    "description": "Night fountain and tower views.",
+    "address": "Kuala Lumpur City Centre, Kuala Lumpur",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=KLCC%20Park%20and%20Lake%20Symphony%2C%20Kuala%20Lumpur%20City%20Centre%2C%20Kuala%20Lumpur",
+    "coordinateSource": "https://en.wikipedia.org/wiki/KLCC_Park",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulmd-le-meridien-kuala-lumpur/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/DSbrqttCfJz/",
+      "https://www.instagram.com/reel/Dd1i5l0NKR9/",
+      "https://www.instagram.com/reel/DeNJZdXMRmW/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Det0a2DBcZg/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/",
+      "https://www.instagram.com/reel/DgnRqapyksr/"
+    ],
+    "reelNumbers": [
+      1,
+      2,
+      3,
+      5,
+      12,
+      40,
+      50,
+      20
+    ],
+    "descriptionMs": "Air pancut malam dan pemandangan menara.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-003",
+    "name": "Suria KLCC",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.15738,
+    "lng": 101.71221,
+    "description": "Mall beneath the towers.",
+    "address": "Kuala Lumpur City Centre, 50088 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Suria%20KLCC%2C%20Kuala%20Lumpur%20City%20Centre%2C%2050088%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/W23034336",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulmd-le-meridien-kuala-lumpur/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/Dd1i5l0NKR9/",
+      "https://www.instagram.com/reel/DeNJZdXMRmW/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/DehuQ-BTo-o/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/DgnRqapyksr/"
+    ],
+    "reelNumbers": [
+      2,
+      3,
+      5,
+      7,
+      12,
+      20
+    ],
+    "descriptionMs": "Pusat beli-belah di bawah menara.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-004",
+    "name": "SkyBar at Traders Hotel",
+    "category": "nightlife",
+    "type": "Rooftop bar",
+    "lat": 3.1541033,
+    "lng": 101.7150455,
+    "description": "Tower-view seating; Reel mentions minimum spend, confirm before booking.",
+    "address": "Level 33, Traders Hotel Kuala Lumpur, Persiaran KLCC, 50088 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=SkyBar%20at%20Traders%20Hotel%2C%20Level%2033%2C%20Traders%20Hotel%20Kuala%20Lumpur%2C%20Persiaran%20KLCC%2C%2050088%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/node/13539920434",
+    "addressSource": "https://www.shangri-la.com/en/kualalumpur/traders/dining/bars-lounges/sky-bar/",
+    "reels": [
+      "https://www.instagram.com/reel/Dd1i5l0NKR9/"
+    ],
+    "reelNumbers": [
+      2
+    ],
+    "descriptionMs": "Tempat duduk dengan pemandangan menara; Reel menyebut perbelanjaan minimum, semak sebelum menempah.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-005",
+    "name": "Four Seasons Place / The Shoppes",
+    "category": "shopping",
+    "type": "Shopping / landmark",
+    "lat": 3.1580799,
+    "lng": 101.7138657,
+    "description": "Background landmark or incidental.",
+    "address": "145 Jalan Ampang, 50450 Kuala Lumpur, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Four%20Seasons%20Place%20/%20The%20Shoppes%2C%20145%20Jalan%20Ampang%2C%2050450%20Kuala%20Lumpur%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/524812840",
+    "addressSource": "https://www.openstreetmap.org/way/524812840",
+    "reels": [
+      "https://www.instagram.com/reel/Dd1i5l0NKR9/",
+      "https://www.instagram.com/reel/DhGAgqUTL9M/"
+    ],
+    "reelNumbers": [
+      2,
+      13
+    ],
+    "descriptionMs": "Mercu tanda di latar belakang atau kelihatan secara kebetulan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-006",
+    "name": "Avenue K Shopping Mall",
+    "category": "shopping",
+    "type": "Shopping / seasonal event",
+    "lat": 3.1594534,
+    "lng": 101.7135977,
+    "description": "Artificial snowfall shown; seasonal timing must be checked.",
+    "address": "Avenue K, 156, Jalan Ampang, Kampung Sungai Baru, Kampung Paya, Kampung Cendana, Kuala Lumpur, 50088, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Avenue%20K%20Shopping%20Mall%2C%20Avenue%20K%2C%20156%2C%20Jalan%20Ampang%2C%20Kampung%20Sungai%20Baru%2C%20Kampung%20Paya%2C%20Kampung%20Cendana%2C%20Kuala%20Lumpur%2C%2050088%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/390547190",
+    "addressSource": "https://www.openstreetmap.org/way/390547190",
+    "reels": [
+      "https://www.instagram.com/reel/DhGAgqUTL9M/"
+    ],
+    "reelNumbers": [
+      13
+    ],
+    "descriptionMs": "Salji buatan ditunjukkan; semak masa acara bermusim.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-008",
+    "name": "Thean Hou Temple",
+    "category": "sights",
+    "type": "Temple",
+    "lat": 3.12183,
+    "lng": 101.68765,
+    "description": "Chinese temple and city views.",
+    "address": "65 Persiaran Endah, Taman Persiaran Desa, 50460 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Thean%20Hou%20Temple%2C%2065%20Persiaran%20Endah%2C%20Taman%20Persiaran%20Desa%2C%2050460%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/W453802547",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulmd-le-meridien-kuala-lumpur/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/DSbrqttCfJz/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Dfph4VztsI4/",
+      "https://www.instagram.com/reel/Det0a2DBcZg/"
+    ],
+    "reelNumbers": [
+      1,
+      5,
+      12,
+      38,
+      40
+    ],
+    "descriptionMs": "Kuil Cina dan pemandangan bandar.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-009",
+    "name": "KL Tower (Menara Kuala Lumpur)",
+    "category": "sights",
+    "type": "Observation tower",
+    "lat": 3.152815,
+    "lng": 101.703651,
+    "description": "Skyline views.",
+    "address": "2 Jalan Punchak, off Jalan P. Ramlee, 50250 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=KL%20Tower%20%28Menara%20Kuala%20Lumpur%29%2C%202%20Jalan%20Punchak%2C%20off%20Jalan%20P.%20Ramlee%2C%2050250%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.latlong.net/place/kuala-lumpur-tower-kuala-lumpur-malaysia-22528.html",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulmd-le-meridien-kuala-lumpur/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/DeNJZdXMRmW/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Dfph4VztsI4/"
+    ],
+    "reelNumbers": [
+      3,
+      12,
+      38
+    ],
+    "descriptionMs": "Pemandangan latar langit.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-010",
+    "name": "KL Forest Eco Park",
+    "category": "nature",
+    "type": "Nature / canopy walk",
+    "lat": 3.1529313,
+    "lng": 101.7026923,
+    "description": "Forest canopy walkway.",
+    "address": "Jalan Puncak off Jalan P. Ramlee, 50250 Kuala Lumpur",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=KL%20Forest%20Eco%20Park%2C%20Jalan%20Puncak%20off%20Jalan%20P.%20Ramlee%2C%2050250%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/28287741",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulfk-four-points-kuala-lumpur-city-centre/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      5,
+      12
+    ],
+    "descriptionMs": "Laluan pejalan kaki di kanopi hutan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-011",
+    "name": "Bukit Bintang",
+    "category": "sights",
+    "type": "District / crossing",
+    "lat": 3.1460953,
+    "lng": 101.7114762,
+    "description": "Shopping, nightlife and crossing.",
+    "address": "Bukit Bintang, around the Jalan Bukit Bintang / Jalan Sultan Ismail crossing, Kuala Lumpur",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Bukit%20Bintang%2C%20Bukit%20Bintang%2C%20around%20the%20Jalan%20Bukit%20Bintang%20/%20Jalan%20Sultan%20Ismail%20crossing%2C%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/24375094",
+    "addressSource": "https://www.openstreetmap.org/way/24375094",
+    "reels": [
+      "https://www.instagram.com/reel/DSbrqttCfJz/",
+      "https://www.instagram.com/reel/DeORWuEJOvV/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/DZ-XmavppAr/",
+      "https://www.instagram.com/reel/Det0a2DBcZg/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/",
+      "https://www.instagram.com/reel/Dd_UnMsz0b5/"
+    ],
+    "reelNumbers": [
+      1,
+      4,
+      5,
+      6,
+      40,
+      50,
+      19
+    ],
+    "descriptionMs": "Beli-belah, hiburan malam dan lintasan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-012",
+    "name": "Jalan Alor Food Street",
+    "category": "food",
+    "type": "Food street",
+    "lat": 3.145653,
+    "lng": 101.708567,
+    "description": "Street food and nightlife.",
+    "address": "Jalan Alor, Bukit Bintang, 50200 Kuala Lumpur, Malaysia",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Jalan%20Alor%20Food%20Street%2C%20Jalan%20Alor%2C%20Bukit%20Bintang%2C%2050200%20Kuala%20Lumpur%2C%20Malaysia",
+    "coordinateSource": "https://commons.wikimedia.org/wiki/Category:Alor_Street",
+    "addressSource": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/jalan-alor.htm",
+    "reels": [
+      "https://www.instagram.com/reel/DSbrqttCfJz/",
+      "https://www.instagram.com/reel/DeNJZdXMRmW/",
+      "https://www.instagram.com/reel/DeORWuEJOvV/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/DZ-XmavppAr/",
+      "https://www.instagram.com/reel/Db_HhLaMAxv/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Dd6tojxMrP9/",
+      "https://www.instagram.com/reel/Det0a2DBcZg/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      11,
+      12,
+      17,
+      40,
+      50
+    ],
+    "descriptionMs": "Makanan jalanan dan hiburan malam.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-013",
+    "name": "Petaling Street / Chinatown",
+    "category": "shopping",
+    "type": "Market / district",
+    "lat": 3.1434705,
+    "lng": 101.6977375,
+    "description": "Market, food and photogenic streets.",
+    "address": "Jalan Petaling, Kuala Lumpur",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Petaling%20Street%20/%20Chinatown%2C%20Jalan%20Petaling%2C%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/446256442",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulmd-le-meridien-kuala-lumpur/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/DSbrqttCfJz/",
+      "https://www.instagram.com/reel/DeNJZdXMRmW/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/DZ-XmavppAr/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/DeTYgijvk6S/",
+      "https://www.instagram.com/reel/Det0a2DBcZg/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      1,
+      3,
+      5,
+      6,
+      12,
+      24,
+      40,
+      50
+    ],
+    "descriptionMs": "Pasar, makanan dan jalan yang cantik untuk bergambar.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-014",
+    "name": "Kwai Chai Hong",
+    "category": "sights",
+    "type": "Street art / heritage",
+    "lat": 3.1416091,
+    "lng": 101.6977314,
+    "description": "Murals and restored alley.",
+    "address": "Kwai Chai Hong, Lorong Panggung, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Kwai%20Chai%20Hong%2C%20Kwai%20Chai%20Hong%2C%20Lorong%20Panggung%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050000%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/801320516",
+    "addressSource": "https://www.openstreetmap.org/way/801320516",
+    "reels": [
+      "https://www.instagram.com/reel/DeNJZdXMRmW/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Dd6tojxMrP9/"
+    ],
+    "reelNumbers": [
+      3,
+      5,
+      12,
+      17
+    ],
+    "descriptionMs": "Mural dan lorong yang dipulihkan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-015",
+    "name": "Saloma Link",
+    "category": "sights",
+    "type": "Bridge / photo spot",
+    "lat": 3.16104,
+    "lng": 101.70808,
+    "description": "Illuminated pedestrian bridge.",
+    "address": "Lorong Raja Muda Musa 3, Kampung Baru, 50300 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Saloma%20Link%2C%20Lorong%20Raja%20Muda%20Musa%203%2C%20Kampung%20Baru%2C%2050300%20Kuala%20Lumpur",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Saloma_Link",
+    "addressSource": "https://ebooklibrary.kltheguide.com.my/assets/pdf/ebook/kltg/KLTG_46_EBOOK_2024.pdf#page=24",
+    "reels": [
+      "https://www.instagram.com/reel/DSbrqttCfJz/",
+      "https://www.instagram.com/reel/DeNJZdXMRmW/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/DdWEPRltHCh/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      1,
+      3,
+      5,
+      12,
+      15,
+      50
+    ],
+    "descriptionMs": "Jambatan pejalan kaki bercahaya.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-016",
+    "name": "Central Market (Pasar Seni)",
+    "category": "shopping",
+    "type": "Market / shopping",
+    "lat": 3.14572,
+    "lng": 101.69546,
+    "description": "Crafts, art and souvenirs.",
+    "address": "Jalan Hang Kasturi, 50050 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Central%20Market%20%28Pasar%20Seni%29%2C%20Jalan%20Hang%20Kasturi%2C%2050050%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/W23768012",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulfk-four-points-kuala-lumpur-city-centre/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/DSbrqttCfJz/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/DdWEPRltHCh/",
+      "https://www.instagram.com/reel/DewtPdxScnm/",
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/",
+      "https://www.instagram.com/reel/DbAnIyBTB8N/",
+      "https://www.instagram.com/reel/Det0a2DBcZg/",
+      "https://www.instagram.com/reel/DhFfUJKBxZz/"
+    ],
+    "reelNumbers": [
+      1,
+      12,
+      15,
+      18,
+      28,
+      35,
+      40,
+      43
+    ],
+    "descriptionMs": "Kraf, seni dan cenderamata.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-017",
+    "name": "Merdeka Square (Dataran Merdeka)",
+    "category": "sights",
+    "type": "Historic landmark",
+    "lat": 3.1486722,
+    "lng": 101.6931972,
+    "description": "Independence square.",
+    "address": "Jalan Raja, City Centre, 50050 Kuala Lumpur",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Merdeka%20Square%20%28Dataran%20Merdeka%29%2C%20Jalan%20Raja%2C%20City%20Centre%2C%2050050%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.travelfish.org/sight_profile/malaysia/peninsular_malaysia/kuala_lumpur/kuala_lumpur/2340",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulmd-le-meridien-kuala-lumpur/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Det0a2DBcZg/"
+    ],
+    "reelNumbers": [
+      5,
+      12,
+      40
+    ],
+    "descriptionMs": "Dataran kemerdekaan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-018",
+    "name": "Sultan Abdul Samad Building",
+    "category": "sights",
+    "type": "Historic landmark",
+    "lat": 3.148231,
+    "lng": 101.6948581,
+    "description": "Historic architecture and evening photos.",
+    "address": "Jalan Raja, Merdeka Square, 50050 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Sultan%20Abdul%20Samad%20Building%2C%20Jalan%20Raja%2C%20Merdeka%20Square%2C%2050050%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/801337963",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulmd-le-meridien-kuala-lumpur/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/DdWEPRltHCh/",
+      "https://www.instagram.com/reel/Det0a2DBcZg/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/",
+      "https://www.instagram.com/reel/Dd_UnMsz0b5/"
+    ],
+    "reelNumbers": [
+      5,
+      12,
+      15,
+      40,
+      50,
+      19
+    ],
+    "descriptionMs": "Seni bina bersejarah dan foto waktu petang.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-019",
+    "name": "River of Life",
+    "category": "nature",
+    "type": "Waterfront",
+    "lat": 3.1472253,
+    "lng": 101.695192,
+    "description": "Historic riverfront walking and photos.",
+    "address": "River of Life, Bangunan Sultan Abdul Samad, Bukit Bintang, Kuala Lumpur, 50050, Malaysia",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=River%20of%20Life%2C%20River%20of%20Life%2C%20Bangunan%20Sultan%20Abdul%20Samad%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050050%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/node/5316288322",
+    "addressSource": "https://www.openstreetmap.org/node/5316288322",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      12
+    ],
+    "descriptionMs": "Berjalan dan bergambar di tebing sungai bersejarah.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-020",
+    "name": "National Mosque of Malaysia",
+    "category": "sights",
+    "type": "Mosque",
+    "lat": 3.14192,
+    "lng": 101.6921,
+    "description": "Visitor access and dress rules should be checked.",
+    "address": "Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=National%20Mosque%20of%20Malaysia%2C%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/N11832151818",
+    "addressSource": null,
+    "reels": [
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      5,
+      12
+    ],
+    "descriptionMs": "Semak akses pelawat dan peraturan pakaian.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-021",
+    "name": "Islamic Arts Museum Malaysia",
+    "category": "sights",
+    "type": "Museum",
+    "lat": 3.14145,
+    "lng": 101.68975,
+    "description": "Islamic art and architecture.",
+    "address": "Jalan Lembah, Tasik Perdana, 50480 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Islamic%20Arts%20Museum%20Malaysia%2C%20Jalan%20Lembah%2C%20Tasik%20Perdana%2C%2050480%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/W659878360",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulmd-le-meridien-kuala-lumpur/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      12
+    ],
+    "descriptionMs": "Seni dan seni bina Islam.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-022",
+    "name": "Bank Negara Malaysia Museum and Art Gallery",
+    "category": "sights",
+    "type": "Museum",
+    "lat": 3.1573789,
+    "lng": 101.6907149,
+    "description": "Million Dollar Tunnel.",
+    "address": "Bank Negara Malaysia Museum and Art Gallery, 2, Jalan Dato Onn, Chow Kit, Bukit Bintang, Kuala Lumpur, 50480, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Bank%20Negara%20Malaysia%20Museum%20and%20Art%20Gallery%2C%20Bank%20Negara%20Malaysia%20Museum%20and%20Art%20Gallery%2C%202%2C%20Jalan%20Dato%20Onn%2C%20Chow%20Kit%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050480%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/node/10682643094",
+    "addressSource": "https://www.openstreetmap.org/node/10682643094",
+    "reels": [
+      "https://www.instagram.com/reel/Dg-YVyuhWry/"
+    ],
+    "reelNumbers": [
+      5
+    ],
+    "descriptionMs": "Terowong Million Dollar.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-023",
+    "name": "Sri Mahamariamman Temple",
+    "category": "sights",
+    "type": "Temple",
+    "lat": 3.1434383,
+    "lng": 101.6962607,
+    "description": "Historic Hindu temple.",
+    "address": "163 Jalan Tun H. S. Lee, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Sri%20Mahamariamman%20Temple%2C%20163%20Jalan%20Tun%20H.%20S.%20Lee%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/1248817862",
+    "addressSource": "https://www.marriott.com/en-us/hotels/kulfk-four-points-kuala-lumpur-city-centre/experiences/",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      12
+    ],
+    "descriptionMs": "Kuil Hindu bersejarah.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-024",
+    "name": "Little India (Brickfields)",
+    "category": "sights",
+    "type": "District",
+    "lat": 3.1290537,
+    "lng": 101.6840403,
+    "description": "Indian food and shopping.",
+    "address": "Little India, Jalan Tun Sambanthan, Brickfields, Kuala Lumpur, 50470, Malaysia",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Little%20India%20%28Brickfields%29%2C%20Little%20India%2C%20Jalan%20Tun%20Sambanthan%2C%20Brickfields%2C%20Kuala%20Lumpur%2C%2050470%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/node/4327707896",
+    "addressSource": "https://www.openstreetmap.org/node/4327707896",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      12
+    ],
+    "descriptionMs": "Makanan India dan beli-belah.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-025",
+    "name": "Sri Kandaswamy Kovil",
+    "category": "sights",
+    "type": "Temple",
+    "lat": 3.1337421,
+    "lng": 101.6935029,
+    "description": "Hindu temple in Brickfields.",
+    "address": "Sri Kandaswamy Kovil, 3, Lorong Scott, Brickfields, Kuala Lumpur, 50470, Malaysia",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Sri%20Kandaswamy%20Kovil%2C%20Sri%20Kandaswamy%20Kovil%2C%203%2C%20Lorong%20Scott%2C%20Brickfields%2C%20Kuala%20Lumpur%2C%2050470%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/1317052902",
+    "addressSource": "https://www.openstreetmap.org/way/1317052902",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      12
+    ],
+    "descriptionMs": "Kuil Hindu di Brickfields.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-026",
+    "name": "Kampung Baru",
+    "category": "sights",
+    "type": "District",
+    "lat": 3.1643874,
+    "lng": 101.7054807,
+    "description": "Traditional neighborhood.",
+    "address": "Kampung Baru (Kampung Bharu), Kuala Lumpur",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Kampung%20Baru%2C%20Kampung%20Baru%20%28Kampung%20Bharu%29%2C%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/relation/13829722",
+    "addressSource": "https://www.openstreetmap.org/relation/13829722",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      12
+    ],
+    "descriptionMs": "Kejiranan tradisional.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-027",
+    "name": "Chow Kit",
+    "category": "sights",
+    "type": "District",
+    "lat": 3.1674083,
+    "lng": 101.6983739,
+    "description": "Food and local neighborhood.",
+    "address": "Chow Kit, Kuala Lumpur; representative pin near Chow Kit monorail station",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chow%20Kit%2C%20Chow%20Kit%2C%20Kuala%20Lumpur%3B%20representative%20pin%20near%20Chow%20Kit%20monorail%20station",
+    "coordinateSource": "https://www.openstreetmap.org/way/24375086",
+    "addressSource": "https://www.openstreetmap.org/way/24375086",
+    "reels": [
+      "https://www.instagram.com/reel/DZ-XmavppAr/"
+    ],
+    "reelNumbers": [
+      6
+    ],
+    "descriptionMs": "Makanan dan kawasan kejiranan tempatan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-028",
+    "name": "The Row KL",
+    "category": "food",
+    "type": "Dining / heritage",
+    "lat": 3.1582465,
+    "lng": 101.6994905,
+    "description": "Restored shophouses and nightlife.",
+    "address": "Jalan Doraisamy, Chow Kit, Kuala Lumpur",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=The%20Row%20KL%2C%20Jalan%20Doraisamy%2C%20Chow%20Kit%2C%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/1120020184",
+    "addressSource": "https://www.openstreetmap.org/way/1120020184",
+    "reels": [
+      "https://www.instagram.com/reel/DZ-XmavppAr/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      6,
+      50
+    ],
+    "descriptionMs": "Rumah kedai yang dipulihkan dan hiburan malam.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-029",
+    "name": "REXKL",
+    "category": "sights",
+    "type": "Arts / food",
+    "lat": 3.1448531,
+    "lng": 101.6982505,
+    "description": "Former cinema with creative businesses.",
+    "address": "REXKL, 80, Jalan Sultan, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=REXKL%2C%20REXKL%2C%2080%2C%20Jalan%20Sultan%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050000%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/24577274",
+    "addressSource": "https://www.openstreetmap.org/way/24577274",
+    "reels": [
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/",
+      "https://www.instagram.com/reel/DhFfUJKBxZz/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      5,
+      12,
+      28,
+      43,
+      50
+    ],
+    "descriptionMs": "Bekas pawagam dengan perniagaan kreatif.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-030",
+    "name": "BookXcess REXKL",
+    "category": "shopping",
+    "type": "Bookshop",
+    "lat": 3.1448531,
+    "lng": 101.6982505,
+    "description": "Multi-level bookstore in REXKL.",
+    "address": "Level 2, REXKL, 80 Jalan Sultan, 50000 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=BookXcess%20REXKL%2C%20Level%202%2C%20REXKL%2C%2080%20Jalan%20Sultan%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/24577274",
+    "addressSource": "https://www.bookxcess.com/pages/stores",
+    "reels": [
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      5,
+      12,
+      28,
+      50
+    ],
+    "descriptionMs": "Kedai buku bertingkat di REXKL.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-031",
+    "name": "Zhongshan Building",
+    "category": "sights",
+    "type": "Arts / culture",
+    "lat": 3.1378922,
+    "lng": 101.697139,
+    "description": "Studios and cafés.",
+    "address": "Zhongshan Building, 82, Jalan Rotan, Kampung Attap, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Zhongshan%20Building%2C%20Zhongshan%20Building%2C%2082%2C%20Jalan%20Rotan%2C%20Kampung%20Attap%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050000%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/480033934",
+    "addressSource": "https://www.openstreetmap.org/way/480033934",
+    "reels": [
+      "https://www.instagram.com/reel/DdWEPRltHCh/",
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/"
+    ],
+    "reelNumbers": [
+      15,
+      28
+    ],
+    "descriptionMs": "Studio dan kafe.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-032",
+    "name": "Pavilion Kuala Lumpur",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.149154,
+    "lng": 101.7129531,
+    "description": "Mall, cafes and Tokyo Street.",
+    "address": "Pavilion Kuala Lumpur, 168, Jalan Bukit Bintang, Pinggiran TRX, Bukit Bintang, Kuala Lumpur, 55100, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Pavilion%20Kuala%20Lumpur%2C%20Pavilion%20Kuala%20Lumpur%2C%20168%2C%20Jalan%20Bukit%20Bintang%2C%20Pinggiran%20TRX%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2055100%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/28271276",
+    "addressSource": "https://www.openstreetmap.org/way/28271276",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/DewtPdxScnm/",
+      "https://www.instagram.com/reel/Dfph4VztsI4/",
+      "https://www.instagram.com/reel/DdTqTLKIJTs/",
+      "https://www.instagram.com/reel/DhFYjD6z_Ed/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      12,
+      18,
+      38,
+      41,
+      48,
+      50
+    ],
+    "descriptionMs": "Pusat beli-belah, kafe dan Tokyo Street.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-033",
+    "name": "Tokyo Street (Pavilion KL)",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.149154,
+    "lng": 101.7129531,
+    "description": "Japanese-themed shopping zone.",
+    "address": "Level 6, Pavilion Kuala Lumpur, 168 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Street%20%28Pavilion%20KL%29%2C%20Level%206%2C%20Pavilion%20Kuala%20Lumpur%2C%20168%20Jalan%20Bukit%20Bintang%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/28271276",
+    "addressSource": "https://www.pavilion-kl.com/",
+    "reels": [
+      "https://www.instagram.com/reel/DhFYjD6z_Ed/"
+    ],
+    "reelNumbers": [
+      48
+    ],
+    "descriptionMs": "Zon beli-belah bertema Jepun.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-034",
+    "name": "Lot 10",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.1463524,
+    "lng": 101.7119751,
+    "description": "Space & Time Cube is inside/associated with the mall; verify level.",
+    "address": "Lot 10, 50, Jalan Sultan Ismail, Dollah Village, Bukit Bintang, Kuala Lumpur, 50200, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Lot%2010%2C%20Lot%2010%2C%2050%2C%20Jalan%20Sultan%20Ismail%2C%20Dollah%20Village%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050200%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/190885803",
+    "addressSource": "https://www.openstreetmap.org/way/190885803",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Dd_UnMsz0b5/"
+    ],
+    "reelNumbers": [
+      12,
+      19
+    ],
+    "descriptionMs": "Space & Time Cube berada di dalam atau berkaitan dengan pusat beli-belah ini; semak tingkatnya.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-035",
+    "name": "Space & Time Cube",
+    "category": "fun",
+    "type": "Immersive attraction",
+    "lat": 3.1463524,
+    "lng": 101.7119751,
+    "description": "Immersive digital art / experiences.",
+    "address": "Level 3, Isetan @ Lot 10, 50 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Space%20%26%20Time%20Cube%2C%20Level%203%2C%20Isetan%20%40%20Lot%2010%2C%2050%20Jalan%20Sultan%20Ismail%2C%2050250%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/190885803",
+    "addressSource": "https://spaceandtimecube.com.my/contact-us/",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      12
+    ],
+    "descriptionMs": "Seni digital dan pengalaman imersif.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-036",
+    "name": "Immersify KL",
+    "category": "fun",
+    "type": "Immersive attraction",
+    "lat": 3.1399242,
+    "lng": 101.7089805,
+    "description": "Immersive digital art.",
+    "address": "Immersify Kuala Lumpur, Level G & 1 BBCC Hab, Jalan Hang Tuah, Bukit Bintang, Kuala Lumpur, 55100, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Immersify%20KL%2C%20Immersify%20Kuala%20Lumpur%2C%20Level%20G%20%26%201%20BBCC%20Hab%2C%20Jalan%20Hang%20Tuah%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2055100%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/node/12469300177",
+    "addressSource": "https://www.openstreetmap.org/node/12469300177",
+    "reels": [
+      "https://www.instagram.com/reel/Dg-YVyuhWry/"
+    ],
+    "reelNumbers": [
+      5
+    ],
+    "descriptionMs": "Seni digital imersif.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-037",
+    "name": "The Exchange TRX / TRX City Park",
+    "category": "shopping",
+    "type": "Shopping / rooftop park",
+    "lat": 3.1425382,
+    "lng": 101.7180795,
+    "description": "Retail and rooftop green space.",
+    "address": "The Exchange TRX, Persiaran TRX, Tun Razak Exchange (TRX), Maluri, Pudu, Kuala Lumpur, 55188, Malaysia",
+    "precision": "area",
+    "branchStatus": "identified",
+    "verification": "sourced area pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=The%20Exchange%20TRX%20/%20TRX%20City%20Park%2C%20The%20Exchange%20TRX%2C%20Persiaran%20TRX%2C%20Tun%20Razak%20Exchange%20%28TRX%29%2C%20Maluri%2C%20Pudu%2C%20Kuala%20Lumpur%2C%2055188%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/863227716",
+    "addressSource": "https://www.openstreetmap.org/way/863227716",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/Dam61cpPaTk/",
+      "https://www.instagram.com/reel/DfrQ0dOxooZ/",
+      "https://www.instagram.com/reel/Dcfsn4ETy8A/"
+    ],
+    "reelNumbers": [
+      12,
+      27,
+      33,
+      36
+    ],
+    "descriptionMs": "Kedai runcit dan kawasan hijau di atas bumbung.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-038",
+    "name": "The Exchange 106",
+    "category": "sights",
+    "type": "Landmark / dining",
+    "lat": 3.1417925,
+    "lng": 101.7187008,
+    "description": "Skyscraper; #27 names buffet location.",
+    "address": "The Exchange 106, Menara Exchange 106, Lingkaran TRX, Tun Razak Exchange (TRX), Maluri, Pudu, Kuala Lumpur, 55188, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=The%20Exchange%20106%2C%20The%20Exchange%20106%2C%20Menara%20Exchange%20106%2C%20Lingkaran%20TRX%2C%20Tun%20Razak%20Exchange%20%28TRX%29%2C%20Maluri%2C%20Pudu%2C%20Kuala%20Lumpur%2C%2055188%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/503451214",
+    "addressSource": "https://www.openstreetmap.org/way/503451214",
+    "reels": [
+      "https://www.instagram.com/reel/Dd1i5l0NKR9/",
+      "https://www.instagram.com/reel/Dam61cpPaTk/"
+    ],
+    "reelNumbers": [
+      2,
+      27
+    ],
+    "descriptionMs": "Pencakar langit; Reel #27 menamakan lokasi bufet.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-039",
+    "name": "LaLaport Bukit Bintang City Centre",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.140621,
+    "lng": 101.7081781,
+    "description": "Mall beside Lucentia.",
+    "address": "LaLaport BBCC, 2, Jalan Hang Tuah, Bukit Bintang, Kuala Lumpur, 55100, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=LaLaport%20Bukit%20Bintang%20City%20Centre%2C%20LaLaport%20BBCC%2C%202%2C%20Jalan%20Hang%20Tuah%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2055100%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/node/11385951261",
+    "addressSource": "https://www.openstreetmap.org/node/11385951261",
+    "reels": [
+      "https://www.instagram.com/reel/Dd1i5l0NKR9/"
+    ],
+    "reelNumbers": [
+      2
+    ],
+    "descriptionMs": "Pusat beli-belah bersebelahan Lucentia.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-040",
+    "name": "Harmony Lucentia Residences BBCC",
+    "category": "stay",
+    "type": "Accommodation",
+    "lat": 3.1392591,
+    "lng": 101.7083497,
+    "description": "Creator's accommodation / pool.",
+    "address": "Lucentia Residences, 2, Jalan Hang Tuah, Bukit Bintang, Kuala Lumpur, 55100, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Harmony%20Lucentia%20Residences%20BBCC%2C%20Lucentia%20Residences%2C%202%2C%20Jalan%20Hang%20Tuah%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2055100%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/886576421",
+    "addressSource": "https://www.openstreetmap.org/way/886576421",
+    "reels": [
+      "https://www.instagram.com/reel/Dd1i5l0NKR9/"
+    ],
+    "reelNumbers": [
+      2
+    ],
+    "descriptionMs": "Penginapan dan kolam renang pencipta kandungan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-041",
+    "name": "Platinum Suites",
+    "category": "stay",
+    "type": "Accommodation",
+    "lat": 3.1586925,
+    "lng": 101.7039258,
+    "description": "Named in caption keywords, exact property/branch check.",
+    "address": "The FACE Platinum Suites, 1020, Jalan Sultan Ismail, Kampung Hujung Pasir, Kampung Paya, Kampung Cendana, Kuala Lumpur, 50300, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Platinum%20Suites%2C%20The%20FACE%20Platinum%20Suites%2C%201020%2C%20Jalan%20Sultan%20Ismail%2C%20Kampung%20Hujung%20Pasir%2C%20Kampung%20Paya%2C%20Kampung%20Cendana%2C%20Kuala%20Lumpur%2C%2050300%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/467974084",
+    "addressSource": "https://www.openstreetmap.org/way/467974084",
+    "reels": [
+      "https://www.instagram.com/reel/Dfph4VztsI4/"
+    ],
+    "reelNumbers": [
+      38
+    ],
+    "descriptionMs": "Disebut dalam kapsyen; semak hartanah atau cawangan sebenar.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-042",
+    "name": "Merdeka 118",
+    "category": "sights",
+    "type": "Landmark",
+    "lat": 3.1416214,
+    "lng": 101.7006856,
+    "description": "Caption keyword; not verified as a visitor stop.",
+    "address": "Merdeka Maybank Tower, Jalan Stadium, Merdeka 118 Precinct, Bukit Bintang, Kuala Lumpur, 50118, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Merdeka%20118%2C%20Merdeka%20Maybank%20Tower%2C%20Jalan%20Stadium%2C%20Merdeka%20118%20Precinct%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050118%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/645604854",
+    "addressSource": "https://www.openstreetmap.org/way/645604854",
+    "reels": [
+      "https://www.instagram.com/reel/Dfph4VztsI4/"
+    ],
+    "reelNumbers": [
+      38
+    ],
+    "descriptionMs": "Kata kunci kapsyen; belum disahkan sebagai tempat lawatan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-043",
+    "name": "Tuah 1895",
+    "category": "nightlife",
+    "type": "Nightlife / dining",
+    "lat": 3.1411206,
+    "lng": 101.7073271,
+    "description": "Named at 0:06, nighttime city view.",
+    "address": "Tuah 1895, 2, Jalan Hang Tuah, Bukit Bintang, Kuala Lumpur, 55100, Malaysia",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Tuah%201895%2C%20Tuah%201895%2C%202%2C%20Jalan%20Hang%20Tuah%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2055100%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/way/690817756",
+    "addressSource": "https://www.openstreetmap.org/way/690817756",
+    "reels": [
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      50
+    ],
+    "descriptionMs": "Disebut pada 0:06, pemandangan bandar waktu malam.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-044",
+    "name": "Fahrenheit88",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.14707,
+    "lng": 101.71288,
+    "description": "Visible opposite Pavilion; incidental.",
+    "address": "179 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Fahrenheit88%2C%20179%20Jalan%20Bukit%20Bintang%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/W190885797",
+    "addressSource": "https://mapcarta.com/W190885797",
+    "reels": [
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      50
+    ],
+    "descriptionMs": "Kelihatan bertentangan Pavilion secara kebetulan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-045",
+    "name": "KLCG Confectionery & Bakery (Medan Pasar, current alternative)",
+    "category": "food",
+    "type": "Cafe / bakery",
+    "lat": 3.147031,
+    "lng": 101.695847,
+    "description": "Cafe meal, pastries; #9 includes historical Reel price. Official site lists the original Dataran Merdeka outlet as closed; Medan Pasar and Jalan Ampang as open. Pin is near the Medan Pasar storefront (photo viewpoint), not an exact verified doorway.",
+    "address": "2 Medan Pasar, City Centre, 50050 Kuala Lumpur",
+    "precision": "street-level",
+    "branchStatus": "current alternative; original Reel branch not confirmed",
+    "verification": "sourced street-level pin; current alternative; original Reel branch not confirmed",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=KLCG%20Confectionery%20%26%20Bakery%20%28Medan%20Pasar%2C%20current%20alternative%29%2C%202%20Medan%20Pasar%2C%20City%20Centre%2C%2050050%20Kuala%20Lumpur",
+    "coordinateSource": "https://commons.wikimedia.org/wiki/File:KLCG_Bakery_(formerly_Sin_Seng_Nam_Kopitiam).jpg",
+    "addressSource": "https://klcg.online/contact-us/",
+    "reels": [
+      "https://www.instagram.com/reel/DfrBqJ0Rvjh/",
+      "https://www.instagram.com/reel/DewtPdxScnm/",
+      "https://www.instagram.com/reel/DhFfUJKBxZz/"
+    ],
+    "reelNumbers": [
+      9,
+      18,
+      43
+    ],
+    "descriptionMs": "Hidangan kafe dan pastri; #9 menyebut harga lama. Laman rasmi menyatakan cawangan asal Dataran Merdeka telah ditutup; Medan Pasar dan Jalan Ampang dibuka. Pin berhampiran kedai Medan Pasar, bukan pintu masuk yang disahkan.",
+    "branchStatusMs": "Alternatif semasa; cawangan asal Reel belum disahkan"
+  },
+  {
+    "id": "MY-046",
+    "name": "Kafe Jamboo (Monster House)",
+    "category": "food",
+    "type": "Cafe",
+    "lat": 3.1490357,
+    "lng": 101.6979719,
+    "description": "Theme cafe; matcha highlighted.",
+    "address": "19G Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Kafe%20Jamboo%20%28Monster%20House%29%2C%2019G%20Jalan%20Tun%20H%20S%20Lee%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/node/10216303624",
+    "addressSource": "https://www.google.com/maps/search/?api=1&query=Jamboo+Cafe+KL&query_place_id=ChIJWapnqgtJzDERMRcNW_aaj3Y",
+    "reels": [
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/DfrBqJ0Rvjh/",
+      "https://www.instagram.com/reel/Dd6tojxMrP9/"
+    ],
+    "reelNumbers": [
+      5,
+      9,
+      17
+    ],
+    "descriptionMs": "Kafe bertema; matcha ditonjolkan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-047",
+    "name": "Chef Kecik Boulangerie",
+    "category": "food",
+    "type": "Bakery",
+    "lat": 3.1416292,
+    "lng": 101.7076154,
+    "description": "Chocolate dessert; branch needs confirmation.",
+    "address": "G-99 & G-100, Plaza Tuah 1895, 2 Jalan Hang Tuah, Bukit Bintang, 55100 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chef%20Kecik%20Boulangerie%2C%20G-99%20%26%20G-100%2C%20Plaza%20Tuah%201895%2C%202%20Jalan%20Hang%20Tuah%2C%20Bukit%20Bintang%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/node/12606472720",
+    "addressSource": "https://chefkecikkl.orderla.my/iftar-bersama-chefkecikboulangerie-bukit-bintang",
+    "reels": [
+      "https://www.instagram.com/reel/DfrBqJ0Rvjh/"
+    ],
+    "reelNumbers": [
+      9
+    ],
+    "descriptionMs": "Pencuci mulut coklat; cawangan perlu disahkan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-048",
+    "name": "Damascus Bukit Bintang (WOLO branch)",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.147269,
+    "lng": 101.711257,
+    "description": "Viral shawarma.",
+    "address": "Beside WOLO Hotel, corner of Jalan Bukit Bintang and Jalan Sultan Ismail, 55100 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "likely WOLO branch; also has other outlets",
+    "verification": "sourced venue pin; likely WOLO branch; also has other outlets",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Damascus%20Bukit%20Bintang%20%28WOLO%20branch%29%2C%20Beside%20WOLO%20Hotel%2C%20corner%20of%20Jalan%20Bukit%20Bintang%20and%20Jalan%20Sultan%20Ismail%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/node/4820073222",
+    "addressSource": "https://damascus.my/locations/",
+    "reels": [
+      "https://www.instagram.com/reel/DeORWuEJOvV/",
+      "https://www.instagram.com/reel/Dg-YVyuhWry/",
+      "https://www.instagram.com/reel/Db_HhLaMAxv/"
+    ],
+    "reelNumbers": [
+      4,
+      5,
+      11
+    ],
+    "descriptionMs": "Shawarma tular.",
+    "branchStatusMs": "Kemungkinan cawangan WOLO; terdapat cawangan lain"
+  },
+  {
+    "id": "MY-049",
+    "name": "Friend Fries",
+    "category": "food",
+    "type": "Street food",
+    "lat": 3.1472,
+    "lng": 101.71157,
+    "description": "Fries in Bukit Bintang. Nearby landmark pin; exact kiosk location may change.",
+    "address": "Jalan Bukit Bintang, near former Naab / 7-Eleven, 55100 Kuala Lumpur",
+    "precision": "street-level",
+    "branchStatus": "identified",
+    "verification": "sourced street-level pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Friend%20Fries%2C%20Jalan%20Bukit%20Bintang%2C%20near%20former%20Naab%20/%207-Eleven%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/restoran-naab.htm",
+    "addressSource": "https://chiefeater.com/chiefeaters/friend-fries-is-saucily-awesome/",
+    "reels": [
+      "https://www.instagram.com/reel/DeORWuEJOvV/",
+      "https://www.instagram.com/reel/DcqhbtVI7ks/"
+    ],
+    "reelNumbers": [
+      4,
+      34
+    ],
+    "descriptionMs": "Kentang goreng di Bukit Bintang. Pin mercu tanda berdekatan; lokasi kios mungkin berubah.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-050",
+    "name": "Mon Chinese Beef Roti",
+    "category": "food",
+    "type": "Street food",
+    "lat": 3.1458847,
+    "lng": 101.7100087,
+    "description": "Beef flatbread.",
+    "address": "82 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Mon%20Chinese%20Beef%20Roti%2C%2082%20Jalan%20Bukit%20Bintang%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/node/4730218189",
+    "addressSource": "https://www.waze.com/live-map/directions/my/wilayah-persekutuan-kuala-lumpur/kuala-lumpur/restoran-mon-chinese-beef-roti?to=place.ChIJ9cU_agA3zDERV6wE5FRAFNE",
+    "reels": [
+      "https://www.instagram.com/reel/DeORWuEJOvV/",
+      "https://www.instagram.com/reel/Df2KQdBCj2W/",
+      "https://www.instagram.com/reel/Db_HhLaMAxv/",
+      "https://www.instagram.com/reel/DcqhbtVI7ks/"
+    ],
+    "reelNumbers": [
+      4,
+      8,
+      11,
+      34
+    ],
+    "descriptionMs": "Roti leper daging lembu.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-051",
+    "name": "Rizz Quesillo",
+    "category": "food",
+    "type": "Dessert",
+    "lat": 3.14644,
+    "lng": 101.709588,
+    "description": "Caramel pudding; #4 unnamed cart not assumed identical. Approximate walking-area pin, not a fixed stall position.",
+    "address": "Jalan Alor / Changkat Bukit Bintang, near MRT Bukit Bintang Gate A, 50200 Kuala Lumpur",
+    "precision": "street-level",
+    "branchStatus": "identified",
+    "verification": "sourced street-level pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Rizz%20Quesillo%2C%20Jalan%20Alor%20/%20Changkat%20Bukit%20Bintang%2C%20near%20MRT%20Bukit%20Bintang%20Gate%20A%2C%2050200%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/jalan-alor.htm",
+    "addressSource": "https://www.foodbevg.com/MY/Kuala-Lumpur/852953681236986/RizzQuesillo",
+    "reels": [
+      "https://www.instagram.com/reel/Db_HhLaMAxv/"
+    ],
+    "reelNumbers": [
+      11
+    ],
+    "descriptionMs": "Puding karamel; gerai tanpa nama dalam #4 tidak dianggap sama. Pin anggaran kawasan berjalan kaki, bukan kedudukan gerai tetap.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-052",
+    "name": "Zhang Lala Mee Tarik (Jalan Sultan)",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.142889,
+    "lng": 101.698584,
+    "description": "Noodles on Jalan Sultan.",
+    "address": "36 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Zhang%20Lala%20Mee%20Tarik%20%28Jalan%20Sultan%29%2C%2036%20Jalan%20Sultan%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://meetarik.com.my/locate-us/jalan-sultan/",
+    "addressSource": "https://meetarik.com.my/locate-us/jalan-sultan/",
+    "reels": [
+      "https://www.instagram.com/reel/Db_HhLaMAxv/"
+    ],
+    "reelNumbers": [
+      11
+    ],
+    "descriptionMs": "Mi di Jalan Sultan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-054",
+    "name": "bröom Artisan Bakery & Cafe (Bukit Bintang)",
+    "category": "food",
+    "type": "Cafe",
+    "lat": 3.1435359,
+    "lng": 101.7048283,
+    "description": "Bakery and café; confirm same branch in #8.",
+    "address": "Bröom At Bukit Bintang, 4, Jalan Sin Chew Kee, Bukit Bintang, Kuala Lumpur, 50150, Malaysia",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=br%C3%B6om%20Artisan%20Bakery%20%26%20Cafe%20%28Bukit%20Bintang%29%2C%20Br%C3%B6om%20At%20Bukit%20Bintang%2C%204%2C%20Jalan%20Sin%20Chew%20Kee%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050150%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/node/6203490776",
+    "addressSource": "https://www.openstreetmap.org/node/6203490776",
+    "reels": [
+      "https://www.instagram.com/reel/DZ-XmavppAr/",
+      "https://www.instagram.com/reel/Df2KQdBCj2W/"
+    ],
+    "reelNumbers": [
+      6,
+      8
+    ],
+    "descriptionMs": "Bakeri dan kafe; sahkan cawangan yang sama dalam #8.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-055",
+    "name": "Ching Ching",
+    "category": "food",
+    "type": "Dessert",
+    "lat": 3.14161,
+    "lng": 101.6975691,
+    "description": "Soft serve; branch needs confirmation.",
+    "address": "Ching Ching by Pandan Republic, 6, Lorong Panggung, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Ching%20Ching%2C%20Ching%20Ching%20by%20Pandan%20Republic%2C%206%2C%20Lorong%20Panggung%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050000%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/node/7181866685",
+    "addressSource": "https://www.openstreetmap.org/node/7181866685",
+    "reels": [
+      "https://www.instagram.com/reel/Df2KQdBCj2W/"
+    ],
+    "reelNumbers": [
+      8
+    ],
+    "descriptionMs": "Aiskrim lembut; cawangan perlu disahkan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-056",
+    "name": "Da Bao",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.1415,
+    "lng": 101.6979,
+    "description": "Storefront.",
+    "address": "145 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Da%20Bao%2C%20145%20Jalan%20Petaling%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.melayualamat.com/en/145-jalan-petaling-city-centre-50000-kuala-lumpur-wilayah-persekutuan-kuala-lumpur-malaysia",
+    "addressSource": "https://www.kulqr.my/vendors/dabao",
+    "reels": [
+      "https://www.instagram.com/reel/Df2KQdBCj2W/"
+    ],
+    "reelNumbers": [
+      8
+    ],
+    "descriptionMs": "Bahagian hadapan kedai.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-057",
+    "name": "Common Grind at The Row",
+    "category": "food",
+    "type": "Cafe",
+    "lat": 3.1580265,
+    "lng": 101.699538,
+    "description": "Coffee.",
+    "address": "42 Jalan Doraisamy, Chow Kit, 50300 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Common%20Grind%20at%20The%20Row%2C%2042%20Jalan%20Doraisamy%2C%20Chow%20Kit%2C%2050300%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/node/10547374409",
+    "addressSource": "https://www.timeout.com/kuala-lumpur/restaurants/common-grind-at-the-row",
+    "reels": [
+      "https://www.instagram.com/reel/DZ-XmavppAr/"
+    ],
+    "reelNumbers": [
+      6
+    ],
+    "descriptionMs": "Kopi.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-058",
+    "name": "VCR (Jalan Galloway)",
+    "category": "food",
+    "type": "Cafe",
+    "lat": 3.1432531,
+    "lng": 101.7054476,
+    "description": "Coffee and brunch.",
+    "address": "VCR, 2, Jalan Galloway, Bukit Bintang, Kuala Lumpur, 50150, Malaysia",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=VCR%20%28Jalan%20Galloway%29%2C%20VCR%2C%202%2C%20Jalan%20Galloway%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur%2C%2050150%2C%20Malaysia",
+    "coordinateSource": "https://www.openstreetmap.org/node/2582028959",
+    "addressSource": "https://www.openstreetmap.org/node/2582028959",
+    "reels": [
+      "https://www.instagram.com/reel/DZ-XmavppAr/"
+    ],
+    "reelNumbers": [
+      6
+    ],
+    "descriptionMs": "Kopi dan sarapan lewat pagi.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-059",
+    "name": "PS150",
+    "category": "nightlife",
+    "type": "Bar",
+    "lat": 3.1409967,
+    "lng": 101.6981964,
+    "description": "Chinatown cocktail bar.",
+    "address": "Ground Floor, 150 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=PS150%2C%20Ground%20Floor%2C%20150%20Jalan%20Petaling%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://steller.co/p/ps150-6rhxCGf6NLwLhRfWf7axjp",
+    "addressSource": "https://www.waze.com/live-map/directions/my/wilayah-persekutuan-kuala-lumpur/kuala-lumpur/ps150?to=place.ChIJX6W7YtpJzDER1ZCh0R1ALPc",
+    "reels": [
+      "https://www.instagram.com/reel/DZ-XmavppAr/"
+    ],
+    "reelNumbers": [
+      6
+    ],
+    "descriptionMs": "Bar koktel di Chinatown.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-060",
+    "name": "Penrose KL",
+    "category": "nightlife",
+    "type": "Bar",
+    "lat": 3.1414211,
+    "lng": 101.697908,
+    "description": "Cocktail bar.",
+    "address": "149 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Penrose%20KL%2C%20149%20Jalan%20Petaling%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/node/11764795869",
+    "addressSource": "https://www.the50.com/bars/best-in-asia/the-list/penrose.html",
+    "reels": [
+      "https://www.instagram.com/reel/DZ-XmavppAr/"
+    ],
+    "reelNumbers": [
+      6
+    ],
+    "descriptionMs": "Bar koktel.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-061",
+    "name": "Meng Kee Grill Fish",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.14551,
+    "lng": 101.7087,
+    "description": "Visible sign near Jalan Alor.",
+    "address": "39 Jalan Alor, Bukit Bintang, 50200 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Meng%20Kee%20Grill%20Fish%2C%2039%20Jalan%20Alor%2C%20Bukit%20Bintang%2C%2050200%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/meng-kee-grill-fish-restaurant.htm",
+    "addressSource": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/meng-kee-grill-fish-restaurant.htm",
+    "reels": [
+      "https://www.instagram.com/reel/DeNJZdXMRmW/"
+    ],
+    "reelNumbers": [
+      3
+    ],
+    "descriptionMs": "Papan tanda kelihatan berhampiran Jalan Alor.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-062",
+    "name": "13DE MARZO Cafe (Pavilion KL)",
+    "category": "food",
+    "type": "Cafe",
+    "lat": 3.149154,
+    "lng": 101.7129531,
+    "description": "Teddy-bear-themed cafe.",
+    "address": "Lot C3.10.04 & E3.10.04, Level 3, Pavilion KL, 168 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=13DE%20MARZO%20Cafe%20%28Pavilion%20KL%29%2C%20Lot%20C3.10.04%20%26%20E3.10.04%2C%20Level%203%2C%20Pavilion%20KL%2C%20168%20Jalan%20Bukit%20Bintang%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/28271276",
+    "addressSource": "https://www.pavilion-kl.com/store/13de-marzo-cafe/",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/",
+      "https://www.instagram.com/reel/DewtPdxScnm/"
+    ],
+    "reelNumbers": [
+      12,
+      18
+    ],
+    "descriptionMs": "Kafe bertema beruang teddy.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-063",
+    "name": "Hot Crush (Pavilion KL)",
+    "category": "food",
+    "type": "Food / dessert",
+    "lat": 3.149154,
+    "lng": 101.7129531,
+    "description": "Caption recommendation.",
+    "address": "Lot C3.02.00, Level 3, Pavilion KL, 168 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Hot%20Crush%20%28Pavilion%20KL%29%2C%20Lot%20C3.02.00%2C%20Level%203%2C%20Pavilion%20KL%2C%20168%20Jalan%20Bukit%20Bintang%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/28271276",
+    "addressSource": "https://www.pavilion-kl.com/store/hot-crush-%E8%B6%81%E7%83%AD%E9%9B%86%E5%90%88/",
+    "reels": [
+      "https://www.instagram.com/reel/DewtPdxScnm/"
+    ],
+    "reelNumbers": [
+      18
+    ],
+    "descriptionMs": "Cadangan dalam kapsyen.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-064",
+    "name": "Erode Amman Mess",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.12937,
+    "lng": 101.68574,
+    "description": "Indian food in Brickfields.",
+    "address": "G9 Retail, Sentral Suites, 248 Jalan Tun Sambanthan, Brickfields, 50470 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Erode%20Amman%20Mess%2C%20G9%20Retail%2C%20Sentral%20Suites%2C%20248%20Jalan%20Tun%20Sambanthan%2C%20Brickfields%2C%2050470%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/sentral-suites.htm",
+    "addressSource": "https://klbrickfields.com/product/erodu-amman-mess",
+    "reels": [
+      "https://www.instagram.com/reel/Df7qbM4p1uy/"
+    ],
+    "reelNumbers": [
+      12
+    ],
+    "descriptionMs": "Makanan India di Brickfields.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-065",
+    "name": "Tommy Le Baker (Zhongshan)",
+    "category": "food",
+    "type": "Bakery / cafe",
+    "lat": 3.1378922,
+    "lng": 101.697139,
+    "description": "Sourdough and coffee.",
+    "address": "No. 82, Zhongshan Building, 80 Jalan Rotan, Kampung Attap, 50460 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Tommy%20Le%20Baker%20%28Zhongshan%29%2C%20No.%2082%2C%20Zhongshan%20Building%2C%2080%20Jalan%20Rotan%2C%20Kampung%20Attap%2C%2050460%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/480033934",
+    "addressSource": "https://www.google.com/maps/search/?api=1&query=Tommy+Le+Baker&query_place_id=ChIJOyU6a9tJzDERUVxnunUeDBk",
+    "reels": [
+      "https://www.instagram.com/reel/DdWEPRltHCh/",
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/"
+    ],
+    "reelNumbers": [
+      15,
+      28
+    ],
+    "descriptionMs": "Roti masam dan kopi.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-066",
+    "name": "Piu Piu Piu",
+    "category": "food",
+    "type": "Cafe",
+    "lat": 3.1378922,
+    "lng": 101.697139,
+    "description": "Zhongshan Building.",
+    "address": "80A, Zhongshan Building, Jalan Rotan, Kampung Attap, 50460 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Piu%20Piu%20Piu%2C%2080A%2C%20Zhongshan%20Building%2C%20Jalan%20Rotan%2C%20Kampung%20Attap%2C%2050460%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/480033934",
+    "addressSource": "https://zafigo.com/travel/zafigo-stories/20220701-the-zhongshan-building-guide-kuala-lumpur/",
+    "reels": [
+      "https://www.instagram.com/reel/DdWEPRltHCh/"
+    ],
+    "reelNumbers": [
+      15
+    ],
+    "descriptionMs": "Bangunan Zhongshan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-067",
+    "name": "NZ Curry House (KLCC view)",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.15974,
+    "lng": 101.70954,
+    "description": "Affordable tower-view alternative; exact branch check.",
+    "address": "Lot 42 Jalan Ampang, 50450 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=NZ%20Curry%20House%20%28KLCC%20view%29%2C%20Lot%2042%20Jalan%20Ampang%2C%2050450%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/W773672850",
+    "addressSource": "https://www.nzcurryhouse.com/find-us/",
+    "reels": [
+      "https://www.instagram.com/reel/DhC92_LSwvz/"
+    ],
+    "reelNumbers": [
+      21
+    ],
+    "descriptionMs": "Pilihan harga berpatutan dengan pemandangan menara; semak cawangan sebenar.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-068",
+    "name": "Ho Kow Hainam Kopitiam",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.1413488,
+    "lng": 101.6976799,
+    "description": "Hainanese kopitiam.",
+    "address": "1 Jalan Balai Polis, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Ho%20Kow%20Hainam%20Kopitiam%2C%201%20Jalan%20Balai%20Polis%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/node/5441907821",
+    "addressSource": "https://www.timeout.com/kuala-lumpur/restaurants/ho-kow-hainam",
+    "reels": [
+      "https://www.instagram.com/reel/DeTYgijvk6S/"
+    ],
+    "reelNumbers": [
+      24
+    ],
+    "descriptionMs": "Kopitiam Hainan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-069",
+    "name": "Kim Lian Kee",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.14417,
+    "lng": 101.69748,
+    "description": "Charcoal-fried Hokkien noodles.",
+    "address": "49 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Kim%20Lian%20Kee%2C%2049%20Jalan%20Petaling%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/restoran-kim-lian-kee.htm",
+    "addressSource": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/restoran-kim-lian-kee.htm",
+    "reels": [
+      "https://www.instagram.com/reel/DeTYgijvk6S/"
+    ],
+    "reelNumbers": [
+      24
+    ],
+    "descriptionMs": "Mi Hokkien goreng arang.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-070",
+    "name": "Lah Lah Land",
+    "category": "shopping",
+    "type": "Souvenirs",
+    "lat": 3.1449,
+    "lng": 101.6974,
+    "description": "Modern locally made souvenirs; branch check.",
+    "address": "31 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Lah%20Lah%20Land%2C%2031%20Jalan%20Petaling%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.melayualamat.com/en/31-jalan-petaling-city-centre-50000-kuala-lumpur-wilayah-persekutuan-kuala-lumpur-malaysia",
+    "addressSource": "https://visitlahlahland.com/pages/contact",
+    "reels": [
+      "https://www.instagram.com/reel/DeTYgijvk6S/"
+    ],
+    "reelNumbers": [
+      24
+    ],
+    "descriptionMs": "Cenderamata moden buatan tempatan; semak cawangan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-071",
+    "name": "Sukiyaki Authentic Japanese Kimuchi & Shabu Shabu (Exchange 106)",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.1417925,
+    "lng": 101.7187008,
+    "description": "Japanese buffet; Reel claims from RM39.80++.",
+    "address": "Lot G13, Ground Floor, Menara Exchange 106, Lingkaran TRX, 55188 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Sukiyaki%20Authentic%20Japanese%20Kimuchi%20%26%20Shabu%20Shabu%20%28Exchange%20106%29%2C%20Lot%20G13%2C%20Ground%20Floor%2C%20Menara%20Exchange%20106%2C%20Lingkaran%20TRX%2C%2055188%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/503451214",
+    "addressSource": "https://exchange106.my/contact",
+    "reels": [
+      "https://www.instagram.com/reel/Dam61cpPaTk/"
+    ],
+    "reelNumbers": [
+      27
+    ],
+    "descriptionMs": "Bufet Jepun; Reel mendakwa harga dari RM39.80++.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-072",
+    "name": "Stellar Coffee (REXKL)",
+    "category": "food",
+    "type": "Cafe",
+    "lat": 3.1448531,
+    "lng": 101.6982505,
+    "description": "Cafe at REXKL entrance.",
+    "address": "REXKL, 80 Jalan Sultan, 50000 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Stellar%20Coffee%20%28REXKL%29%2C%20REXKL%2C%2080%20Jalan%20Sultan%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/24577274",
+    "addressSource": "https://stellarkl.com/pages/contact-information",
+    "reels": [
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/"
+    ],
+    "reelNumbers": [
+      28
+    ],
+    "descriptionMs": "Kafe di pintu masuk REXKL.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-073",
+    "name": "It's Herbs (REXKL)",
+    "category": "food",
+    "type": "Tea house",
+    "lat": 3.1448531,
+    "lng": 101.6982505,
+    "description": "Herbal tea.",
+    "address": "GF-01, REXKL, 80 Jalan Sultan, 50000 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=It%27s%20Herbs%20%28REXKL%29%2C%20GF-01%2C%20REXKL%2C%2080%20Jalan%20Sultan%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/24577274",
+    "addressSource": "https://sense.itsherbs.com/",
+    "reels": [
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/"
+    ],
+    "reelNumbers": [
+      28
+    ],
+    "descriptionMs": "Teh herba.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-074",
+    "name": "Decker's @ REXKL",
+    "category": "food",
+    "type": "Restaurant",
+    "lat": 3.1448531,
+    "lng": 101.6982505,
+    "description": "Food court restaurant.",
+    "address": "REXKL, 80 Jalan Sultan, 50000 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Decker%27s%20%40%20REXKL%2C%20REXKL%2C%2080%20Jalan%20Sultan%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/24577274",
+    "addressSource": "https://rexkl.com/contact",
+    "reels": [
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/"
+    ],
+    "reelNumbers": [
+      28
+    ],
+    "descriptionMs": "Restoran medan selera.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-075",
+    "name": "KANOE Batik (REXKL)",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.1448531,
+    "lng": 101.6982505,
+    "description": "Batik clothing; #35 may feature other branch.",
+    "address": "First Floor, REXKL, 80 Jalan Sultan, 50000 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=KANOE%20Batik%20%28REXKL%29%2C%20First%20Floor%2C%20REXKL%2C%2080%20Jalan%20Sultan%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/24577274",
+    "addressSource": "https://www.kanoewear.com/pages/visit-us",
+    "reels": [
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/",
+      "https://www.instagram.com/reel/DbAnIyBTB8N/"
+    ],
+    "reelNumbers": [
+      28,
+      35
+    ],
+    "descriptionMs": "Pakaian batik; #35 mungkin menunjukkan cawangan lain.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-076",
+    "name": "Apartment 80 Rooftop Dessert Bar",
+    "category": "food",
+    "type": "Dessert",
+    "lat": 3.1448531,
+    "lng": 101.6982505,
+    "description": "Dessert in BookXcess/REXKL.",
+    "address": "3F REXKL, 80 Jalan Sultan, 50000 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Apartment%2080%20Rooftop%20Dessert%20Bar%2C%203F%20REXKL%2C%2080%20Jalan%20Sultan%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/24577274",
+    "addressSource": "https://rexkl.com/contact",
+    "reels": [
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/"
+    ],
+    "reelNumbers": [
+      28
+    ],
+    "descriptionMs": "Pencuci mulut di BookXcess/REXKL.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-077",
+    "name": "Muquera (Central Market)",
+    "category": "shopping",
+    "type": "Souvenir",
+    "lat": 3.14572,
+    "lng": 101.69546,
+    "description": "Hand-painted portrait magnets.",
+    "address": "Central Market, Jalan Hang Kasturi, 50050 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Muquera%20%28Central%20Market%29%2C%20Central%20Market%2C%20Jalan%20Hang%20Kasturi%2C%2050050%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/W23768012",
+    "addressSource": "https://centralmarket.com.my/store-category/arts-and-crafts/muquera-art/",
+    "reels": [
+      "https://www.instagram.com/reel/Dg9OGKlsy6f/"
+    ],
+    "reelNumbers": [
+      28
+    ],
+    "descriptionMs": "Magnet potret yang dilukis tangan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-078",
+    "name": "Evolution at Renaissance Kuala Lumpur",
+    "category": "food",
+    "type": "Restaurant / buffet",
+    "lat": 3.1575,
+    "lng": 101.7053,
+    "description": "Buffet.",
+    "address": "Renaissance Kuala Lumpur Hotel & Convention Centre, corner of Jalan Sultan Ismail and Jalan Ampang, 50450 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Evolution%20at%20Renaissance%20Kuala%20Lumpur%2C%20Renaissance%20Kuala%20Lumpur%20Hotel%20%26%20Convention%20Centre%2C%20corner%20of%20Jalan%20Sultan%20Ismail%20and%20Jalan%20Ampang%2C%2050450%20Kuala%20Lumpur",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Renaissance_Kuala_Lumpur_Hotel",
+    "addressSource": "https://www.evolutionkl.com/our-story",
+    "reels": [
+      "https://www.instagram.com/reel/Dfwc0SPx7FI/"
+    ],
+    "reelNumbers": [
+      30
+    ],
+    "descriptionMs": "Bufet.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-079",
+    "name": "Kantik by Goyo (The Exchange TRX)",
+    "category": "fun",
+    "type": "Spa",
+    "lat": 3.1425382,
+    "lng": 101.7180795,
+    "description": "Head spa and hydro facial; Reel #36 quotes RM495 member/RM550 non-member.",
+    "address": "L1.01.01, Level 1, The Exchange TRX, Persiaran TRX, 55188 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Kantik%20by%20Goyo%20%28The%20Exchange%20TRX%29%2C%20L1.01.01%2C%20Level%201%2C%20The%20Exchange%20TRX%2C%20Persiaran%20TRX%2C%2055188%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/863227716",
+    "addressSource": "https://www.theexchange.my/dine/directory/kantikbygoyo/",
+    "reels": [
+      "https://www.instagram.com/reel/DfrQ0dOxooZ/",
+      "https://www.instagram.com/reel/Dcfsn4ETy8A/"
+    ],
+    "reelNumbers": [
+      33,
+      36
+    ],
+    "descriptionMs": "Spa kepala dan rawatan wajah hidro; Reel #36 menyebut RM495 ahli/RM550 bukan ahli.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-080",
+    "name": "Reto Bukit Bintang",
+    "category": "food",
+    "type": "Food",
+    "lat": 3.1465837,
+    "lng": 101.7107667,
+    "description": "Viral snack; verify exact storefront.",
+    "address": "112 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Reto%20Bukit%20Bintang%2C%20112%20Jalan%20Bukit%20Bintang%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/node/11587383845",
+    "addressSource": "https://www.waze.com/live-map/directions/my/wilayah-persekutuan-kuala-lumpur/kuala-lumpur/restoran-shawarma-reto-sandwich?to=place.ChIJQ7y7lPk3zDERYSywuvBgigY",
+    "reels": [
+      "https://www.instagram.com/reel/DcqhbtVI7ks/"
+    ],
+    "reelNumbers": [
+      34
+    ],
+    "descriptionMs": "Snek tular; sahkan lokasi kedai sebenar.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-081",
+    "name": "Kunafa Fingers",
+    "category": "food",
+    "type": "Dessert",
+    "lat": 3.1476,
+    "lng": 101.7113,
+    "description": "Kunafa dessert.",
+    "address": "44 Jalan Sultan Ismail, Bukit Bintang, 50250 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "candidate branch 1; exact Reel branch not confirmed",
+    "verification": "sourced building pin; candidate branch 1; exact Reel branch not confirmed",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Kunafa%20Fingers%2C%2044%20Jalan%20Sultan%20Ismail%2C%20Bukit%20Bintang%2C%2050250%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.melayualamat.com/en/44-jalan-sultan-ismail-bukit-bintang-55100-kuala-lumpur-wilayah-persekutuan-kuala-lumpur-malaysia",
+    "addressSource": "https://kunafafingers.com/our-location/",
+    "reels": [
+      "https://www.instagram.com/reel/DcqhbtVI7ks/"
+    ],
+    "reelNumbers": [
+      34
+    ],
+    "descriptionMs": "Pencuci mulut kunafa.",
+    "branchStatusMs": "Cawangan calon 1; cawangan sebenar Reel belum disahkan"
+  },
+  {
+    "id": "MY-082",
+    "name": "Gerson Batik",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.1419194,
+    "lng": 101.6972585,
+    "description": "Batik fashion; branch confirmation needed.",
+    "address": "6 Jalan Panggong, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Gerson%20Batik%2C%206%20Jalan%20Panggong%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://gersonbatik.com/",
+    "addressSource": "https://gersonbatik.com/",
+    "reels": [
+      "https://www.instagram.com/reel/DbAnIyBTB8N/"
+    ],
+    "reelNumbers": [
+      35
+    ],
+    "descriptionMs": "Fesyen batik; cawangan perlu disahkan.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-083",
+    "name": "Cap Kucing Kaya Batik",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": null,
+    "lng": null,
+    "description": "Batik fashion; branch confirmation needed. Official brand web store: https://www.capkucingkaya.com/",
+    "address": null,
+    "precision": "unresolved",
+    "branchStatus": "brand identified; physical outlet not confirmed",
+    "verification": "unresolved coordinates; excluded from map pins",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Cap%20Kucing%20Kaya%20Batik%2C%20Kuala%20Lumpur%2C%20Malaysia",
+    "coordinateSource": null,
+    "addressSource": null,
+    "reels": [
+      "https://www.instagram.com/reel/DbAnIyBTB8N/"
+    ],
+    "reelNumbers": [
+      35
+    ],
+    "descriptionMs": "Fesyen batik; cawangan perlu disahkan. Kedai dalam talian rasmi: https://www.capkucingkaya.com/",
+    "branchStatusMs": "Jenama dikenal pasti; premis fizikal belum disahkan"
+  },
+  {
+    "id": "MY-084",
+    "name": "Santara Bakehouse",
+    "category": "food",
+    "type": "Bakery",
+    "lat": 3.1414516,
+    "lng": 101.6974198,
+    "description": "Wood-fired banana cake; limited batches and preorders mentioned.",
+    "address": "17, Ground Floor, Jalan Balai Polis, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Santara%20Bakehouse%2C%2017%2C%20Ground%20Floor%2C%20Jalan%20Balai%20Polis%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.foodpanda.my/ms/restaurant/ulmy/santara-kuala-lumpur-ulmy",
+    "addressSource": "https://www.foodpanda.my/ms/restaurant/ulmy/santara-kuala-lumpur-ulmy",
+    "reels": [
+      "https://www.instagram.com/reel/DhEvN_qzse3/"
+    ],
+    "reelNumbers": [
+      42
+    ],
+    "descriptionMs": "Kek pisang dibakar dengan kayu api; keluaran terhad dan prapesanan disebut.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-085",
+    "name": "Dayang Ros Cafe & Boutique",
+    "category": "food",
+    "type": "Cafe / boutique",
+    "lat": 3.14491,
+    "lng": 101.69652,
+    "description": "Pasar Seni walking area.",
+    "address": "121 & 123 Jalan Tun HS Lee, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dayang%20Ros%20Cafe%20%26%20Boutique%2C%20121%20%26%20123%20Jalan%20Tun%20HS%20Lee%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/N10836454478",
+    "addressSource": "https://www.dayangros.com/pages/contact",
+    "reels": [
+      "https://www.instagram.com/reel/DhFfUJKBxZz/"
+    ],
+    "reelNumbers": [
+      43
+    ],
+    "descriptionMs": "Kawasan berjalan kaki Pasar Seni.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-086",
+    "name": "Chinatown 1974",
+    "category": "nightlife",
+    "type": "Dining / nightlife",
+    "lat": 3.1415,
+    "lng": 101.698,
+    "description": "Named in caption and visible facade. Pin near adjacent street numbers 138–140; exact building pin not independently verified.",
+    "address": "Lot PT 53, 144–148 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+    "precision": "street-level",
+    "branchStatus": "identified",
+    "verification": "sourced street-level pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chinatown%201974%2C%20Lot%20PT%2053%2C%20144%E2%80%93148%20Jalan%20Petaling%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.melayualamat.com/en/4th-floor-wisma-ho-weng-kee-138-140-jalan-petaling",
+    "addressSource": "https://www.chinatown1974.com/visitus",
+    "reels": [
+      "https://www.instagram.com/reel/DhFfUJKBxZz/",
+      "https://www.instagram.com/reel/Ddja2wYTVFd/"
+    ],
+    "reelNumbers": [
+      43,
+      50
+    ],
+    "descriptionMs": "Disebut dalam kapsyen dan bahagian hadapan kelihatan. Pin berhampiran nombor jalan 138–140; lokasi bangunan sebenar belum disahkan secara bebas.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-087",
+    "name": "A Piece of Malaysia",
+    "category": "shopping",
+    "type": "Souvenirs",
+    "lat": 3.148231,
+    "lng": 101.6948581,
+    "description": "Shop associated with Sultan Abdul Samad area; verify precise location.",
+    "address": "GF-02, Pejabat Pos Besar Lama, Bangunan Sultan Abdul Samad, Jalan Raja, 50050 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=A%20Piece%20of%20Malaysia%2C%20GF-02%2C%20Pejabat%20Pos%20Besar%20Lama%2C%20Bangunan%20Sultan%20Abdul%20Samad%2C%20Jalan%20Raja%2C%2050050%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/801337963",
+    "addressSource": "https://bsas.com.my/directory/a-piece-of-malaysia/",
+    "reels": [
+      "https://www.instagram.com/reel/DdWEPRltHCh/"
+    ],
+    "reelNumbers": [
+      15
+    ],
+    "descriptionMs": "Kedai berkaitan kawasan Sultan Abdul Samad; sahkan lokasi tepat.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-088",
+    "name": "The Parent Company (ANSA Hotel)",
+    "category": "shopping",
+    "type": "Perfume shopping",
+    "lat": 3.1474333,
+    "lng": 101.7119833,
+    "description": "Caption hashtag; exact branch needs visual confirmation. ANSA Hotel branch visually identified in Reel #22; pin is for hotel building.",
+    "address": "Lot 1.5, ANSA Hotel, 101 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=The%20Parent%20Company%20%28ANSA%20Hotel%29%2C%20Lot%201.5%2C%20ANSA%20Hotel%2C%20101%20Jalan%20Bukit%20Bintang%2C%2055100%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.ansahotels.com/kualalumpur/contact-us",
+    "addressSource": "https://theparentcompany.my/pages/about",
+    "reels": [
+      "https://www.instagram.com/reel/DedVVmUuzTp/"
+    ],
+    "reelNumbers": [
+      22
+    ],
+    "descriptionMs": "Hashtag kapsyen; cawangan sebenar perlu disahkan secara visual. Cawangan ANSA Hotel dikenal pasti dalam Reel #22; pin untuk bangunan hotel.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-089",
+    "name": "Pavilion Bukit Jalil",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.051063,
+    "lng": 101.6705112,
+    "description": "Recycling/ bag station tip, not conventional sightseeing.",
+    "address": "2 Persiaran Jalil 8, Bukit Jalil, 57000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "sourced venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Pavilion%20Bukit%20Jalil%2C%202%20Persiaran%20Jalil%208%2C%20Bukit%20Jalil%2C%2057000%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/way/1010118636",
+    "addressSource": "https://www.pavilion-bukitjalil.com/",
+    "reels": [
+      "https://www.instagram.com/reel/DdTqTLKIJTs/"
+    ],
+    "reelNumbers": [
+      41
+    ],
+    "descriptionMs": "Tip stesen kitar semula/beg, bukan lawatan biasa.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-090",
+    "name": "Intermark Mall",
+    "category": "shopping",
+    "type": "Shopping",
+    "lat": 3.16146,
+    "lng": 101.72018,
+    "description": "Recycling and bag station tip.",
+    "address": "The Intermark, 348 Jalan Tun Razak, 50400 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Intermark%20Mall%2C%20The%20Intermark%2C%20348%20Jalan%20Tun%20Razak%2C%2050400%20Kuala%20Lumpur",
+    "coordinateSource": "https://mapcarta.com/N8532030768",
+    "addressSource": "https://www.intermark-mall.com/contact",
+    "reels": [
+      "https://www.instagram.com/reel/DdTqTLKIJTs/"
+    ],
+    "reelNumbers": [
+      41
+    ],
+    "descriptionMs": "Tip stesen kitar semula dan beg.",
+    "branchStatusMs": "Dikenal pasti"
+  },
+  {
+    "id": "MY-098",
+    "name": "KL Sentral",
+    "category": "transport",
+    "type": "Transport",
+    "lat": 3.134747,
+    "lng": 101.68617,
+    "description": "Train for Batu Caves, bus connection to Genting.",
+    "address": "Kuala Lumpur Sentral, 50470 Kuala Lumpur",
+    "precision": "building",
+    "branchStatus": "identified",
+    "verification": "sourced building pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=KL%20Sentral%2C%20Kuala%20Lumpur%20Sentral%2C%2050470%20Kuala%20Lumpur",
+    "coordinateSource": "https://www.transportmalaysia.com/kl-sentral/",
+    "addressSource": "https://www.transportmalaysia.com/kl-sentral/",
+    "reels": [
+      "https://www.instagram.com/reel/DhFIL8zxaVj/",
+      "https://www.instagram.com/reel/DhFi3WHC55p/",
+      "https://www.instagram.com/reel/Dd_UnMsz0b5/"
+    ],
+    "reelNumbers": [
+      23,
+      25,
+      19
+    ],
+    "descriptionMs": "Keretapi ke Batu Caves, sambungan bas ke Genting.",
+    "branchStatusMs": "Dikenal pasti"
+  }
+]
