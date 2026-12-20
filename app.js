@@ -181,7 +181,7 @@ function externalLink(text, url) {
 function detailContent(place) {
   const body=el('div','place-details');
   body.append(el('strong','',place.name),el('small','',placeType(place)));
-  const price=priceNode(place);if(price)body.append(price);
+  const price=priceNode(place);if(price){body.append(price);body.append(el('small','price-note',t('priceNote')));}
   if(place.description) body.append(el('p','',language==='ms'&&place.descriptionMs ? place.descriptionMs : place.description));
   if(place.address) body.append(el('p','address',place.address));
   if(place.precision && place.precision!=='venue') {
@@ -386,6 +386,7 @@ function applyLanguage(){
   $('menu-toggle').setAttribute('aria-label',t('openMenu'));$('menu-close').setAttribute('aria-label',t('closeMenu'));
   $('categories').setAttribute('aria-label',t('filters'));
   $('pricefilters').setAttribute('aria-label',t('priceFilters'));
+  $('disclaimer-close').setAttribute('aria-label',t('close'));
   $('fit-city').setAttribute('aria-label',t('fullCity'));$('locate-map').setAttribute('aria-label',t('myLocation'));
   $('language-toggle').textContent=language==='en'?'BM':'EN';
   $('language-toggle').setAttribute('aria-label',language==='en'?'Tukar ke Bahasa Melayu':'Switch to English');
@@ -411,6 +412,11 @@ async function init(){
   $('refresh-route').addEventListener('click',()=>fetchRoute(true));
   $('clear-route').addEventListener('click',clearRoute);
   $('language-toggle').addEventListener('click',()=>{language=language==='en'?'ms':'en';try{localStorage.setItem('kl-language',language);}catch{}applyLanguage();});
+  const disclaimer=$('disclaimer-dialog');
+  $('disclaimer-open').addEventListener('click',()=>{if(!disclaimer.open)disclaimer.showModal();});
+  $('disclaimer-close').addEventListener('click',()=>disclaimer.close());
+  $('disclaimer-ok').addEventListener('click',()=>disclaimer.close());
+  disclaimer.addEventListener('click',event=>{if(event.target===disclaimer)disclaimer.close();});
   document.addEventListener('keydown',event=>{if(event.key==='Escape'){activePopup?.remove();closeMenu();}});
   setMenu(!matchMedia('(max-width:690px)').matches);applyLanguage();
   try{
