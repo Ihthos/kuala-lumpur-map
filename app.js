@@ -204,11 +204,19 @@ function renderMarkers(){
   });
 }
 function closeMenu(){setMenu(false);}
+function setMapLabels(show){
+  if(!map)return;
+  (map.getStyle()?.layers||[]).filter(layer=>['place','transportation_name','water_name'].includes(layer['source-layer'])).forEach(layer=>{
+    if(map.getLayer(layer.id))map.setLayoutProperty(layer.id,'visibility',show?'visible':'none');
+  });
+}
 function setMenu(open){
   $('places-panel').classList.toggle('is-open',open);
   $('menu-toggle').setAttribute('aria-expanded',String(open));
   $('menu-toggle').hidden=open;
   $('places-panel').inert=!open;
+  document.body.classList.toggle('menu-open',open);
+  if(matchMedia('(max-width:690px)').matches)setMapLabels(!open);
 }
 function applyLanguage(){
   document.documentElement.lang=language;
@@ -258,12 +266,13 @@ async function init(){
       map.addSource('city-boundary',{type:'geojson',data:boundary});
       map.addLayer({id:'city-boundary',type:'line',source:'city-boundary',paint:{'line-color':'#43836b','line-width':1.6,'line-opacity':0.9,'line-dasharray':[3,2]}});
       setupNavigation();message('');renderPlaces();
+      if(matchMedia('(max-width:690px)').matches)setMapLabels(!document.body.classList.contains('menu-open'));
       map.on('moveend',renderMarkers);
       map.on('idle',()=>{if(!markers.length&&filteredPlaces.some(hasPin))renderMarkers();});
     });
     map.on('error',e=>{if(!map.loaded())message(t('loading'));});
     map.on('idle',()=>message(''));
-    window.addEventListener('resize',()=>map.resize());
+    window.addEventListener('resize',()=>{map.resize();setMapLabels(!matchMedia('(max-width:690px)').matches||!document.body.classList.contains('menu-open'));});
   }catch(error){console.error(error);message(t('loadError'));}
 }
 init();
