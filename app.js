@@ -41,9 +41,10 @@ function priceNode(place,compact=false){
   const info=priceInfo(place);
   if(!info)return null;
   const node=el('span',compact?'price-inline':'price-meter');
-  const bars=el('span','price-bars');bars.setAttribute('aria-hidden','true');
-  for(let i=1;i<=4;i++){const bar=el('i');if(i<=info.level)bar.classList.add('on');bars.append(bar);}
-  node.append(bars,el('span','price-text',info.range));
+  const signs=el('span','price-signs');signs.setAttribute('aria-hidden','true');
+  for(let i=1;i<=4;i++){const sign=el('span',i<=info.level?'on':'','$');signs.append(sign);}
+  if(!info.free)node.append(signs);
+  node.append(el('span','price-text',info.range));
   if(!compact&&info.basisLabel)node.append(el('small','price-basis',info.basisLabel));
   node.setAttribute('aria-label',`${t('priceGeneral')}: ${info.levelLabel}${info.free?'':', '+info.range+(info.basisLabel?' · '+info.basisLabel:'')}`);
   node.title=`${t('priceGeneral')}: ${info.levelLabel}`;
