@@ -10,6 +10,7 @@ function setupNavigation(){
   map.addSource('driving-route',{type:'geojson',data:emptyGeo});
   map.addLayer({id:'route-outline',type:'line',source:'driving-route',layout:{'line-join':'round','line-cap':'round'},paint:{'line-color':'white','line-width':9}});
   map.addLayer({id:'route-line',type:'line',source:'driving-route',layout:{'line-join':'round','line-cap':'round'},paint:{'line-color':'#0875c1','line-width':5.5}});
+  if(gpsFix)updateGpsMarker(gpsFix);
   map.on('dragstart',()=>{gpsFollowing=false;});
   map.on('zoomstart',event=>{if(event.originalEvent)gpsFollowing=false;});
 }
@@ -39,24 +40,27 @@ function centerGps(){
     map.easeTo({center:[gpsFix.longitude,gpsFix.latitude],zoom:Math.max(map.getZoom(),16),duration:400});
   }
 }
+function updateGpsMarker(fix){
+  if(map?.getSource('gps-accuracy')){
+      map.getSource('gps-accuracy').setData(accuracyPolygon(fix));
+      if(!gpsMarker){
+        const dot=el('div','gps-dot');dot.setAttribute('aria-label','GPS');
+        gpsMarker=new maplibregl.Marker({element:dot}).setLngLat([fix.longitude,fix.latitude]).addTo(map);
+      }else gpsMarker.setLngLat([fix.longitude,fix.latitude]);
+    }
+}
 function startGps(){
   if(gpsWatch!==null){gpsFollowing=true;centerGps();return;}
   if(!navigator.geolocation||!window.isSecureContext){gpsStatus='unavailable';updateGpsUi();return;}
   gpsFollowing=true;gpsStatus='finding';
   gpsWatch=navigator.geolocation.watchPosition(({coords})=>{
     gpsFix=coords;gpsStatus='live';
-    if(map?.getSource('gps-accuracy')){
-      map.getSource('gps-accuracy').setData(accuracyPolygon(coords));
-      if(!gpsMarker){
-        const dot=el('div','gps-dot');dot.setAttribute('aria-label','GPS');
-        gpsMarker=new maplibregl.Marker({element:dot}).setLngLat([coords.longitude,coords.latitude]).addTo(map);
-      }else gpsMarker.setLngLat([coords.longitude,coords.latitude]);
-    }
+    updateGpsMarker(coords);
     if(coords.longitude<viewBounds[0][0]||coords.longitude>viewBounds[1][0]||coords.latitude<viewBounds[0][1]||coords.latitude>viewBounds[1][1])gpsStatus='outside';
     else if(gpsFollowing)centerGps();
     updateGpsUi();
     if(destination&&distanceMeters(coords,{latitude:destination.lat,longitude:destination.lng})<35){routeResult='arrival';renderRoute();}
-    else if(destination&&(!lastRouteFix||(Date.now()-lastRouteTime>30000&&distanceMeters(lastRouteFix,coords)>150)))fetchRoute();
+    else if(destination&&(!lastRouteFix||(Date.now()-lastRouteTime>30000&&distanceMeters(lastRouteFix,coords)>150)))fetchRoute(!lastRouteFix);
   },error=>{
     if(error.code===1){stopGps();gpsStatus='denied';}
     else gpsStatus='unavailable';
@@ -82,7 +86,8 @@ function renderRoute(){
 }
 function startRoute(place){
   if(!hasPin(place))return;
-  destination=place;lastRouteFix=null;routeResult='routeWait';routeGeneration++;
+  destination=place;lastRouteFix=null;routeResult='routeWait';routeGeneration++;routeBusy=false;gpsFollowing=true;
+  map?.getSource('driving-route')?.setData(emptyGeo);
   activePopup?.remove();closeMenu();renderRoute();
   if(gpsFix)fetchRoute(true);else startGps();
 }
@@ -99,7 +104,7 @@ async function fetchRoute(force=false){
     if(generation!==routeGeneration)return;
     map.getSource('driving-route').setData(feature(route.geometry));
     routeResult=route;
-    if(force||!gpsFollowing){gpsFollowing=false;const bounds=new maplibregl.LngLatBounds();route.geometry.coordinates.forEach(p=>bounds.extend(p));map.fitBounds(bounds,{padding:55,maxZoom:16,duration:550});}
+    if(force){const bounds=new maplibregl.LngLatBounds();route.geometry.coordinates.forEach(p=>bounds.extend(p));map.fitBounds(bounds,{padding:55,maxZoom:16,duration:550});}
   }catch(error){if(generation===routeGeneration)routeResult='routeError';}
   finally{if(generation===routeGeneration){routeBusy=false;renderRoute();}}
 }

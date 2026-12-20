@@ -25,7 +25,7 @@ const getCategory = id => categories.find(item => item.id === id) || categories.
 const hasPin = place => Number.isFinite(place.lat) && Number.isFinite(place.lng);
 
 function showCity() {
-  gpsFollowing=false; activePopup?.remove();
+  gpsFollowing=false; activePopup?.remove(); closeMenu();
   map?.fitBounds(cityBounds,{padding:12, duration:650, pitch:0, bearing:0});
 }
 function renderCategories() {
@@ -117,7 +117,6 @@ function renderPlaces() {
     results.append(empty);return;
   }
   filtered.forEach(place=>{
-    const color=getCategory(place.category).color;
     const row=el('button','place-row');row.type='button';row.dataset.placeId=place.id;
     const dot=el('span','list-emoji',placeEmoji(place));
     const name=el('span');name.append(el('strong','',place.name),el('small','',placeType(place)+(hasPin(place)?'':' · '+t('unresolved'))));
@@ -166,7 +165,7 @@ function renderMarkers(){
   const groups=[];
   for(const place of filteredPlaces.filter(hasPin)){
     const point=map.project([place.lng,place.lat]);
-    const group=groups.find(g=>Math.hypot(g.point.x-point.x,g.point.y-point.y)<32);
+    const group=groups.find(g=>Math.hypot(g.point.x-point.x,g.point.y-point.y)<42);
     if(group)group.places.push(place);else groups.push({point,places:[place]});
   }
   groups.forEach(({places:group})=>{
@@ -175,7 +174,10 @@ function renderMarkers(){
     const center=group.reduce((sum,p)=>[sum[0]+p.lng/group.length,sum[1]+p.lat/group.length],[0,0]);
     const markerElement=el('button','place-marker');
     markerElement.type='button';
-    markerElement.append(el('span','marker-emoji',group.length>1?(same?placeEmoji(first):'📍'):placeEmoji(first)));
+    const emojiCounts=new Map();
+    group.forEach(place=>{const emoji=placeEmoji(place);emojiCounts.set(emoji,(emojiCounts.get(emoji)||0)+1);});
+    const emoji=[...emojiCounts].sort((a,b)=>b[1]-a[1])[0][0];
+    markerElement.append(el('span','marker-emoji',emoji));
     if(group.length>1){markerElement.classList.add('group-marker');markerElement.append(el('span','marker-count',String(group.length)));}
     markerElement.setAttribute('aria-label',group.length>1?group.length+' '+t(same?'atLocation':'nearby'):first.name);
     const marker=new maplibregl.Marker({element:markerElement}).setLngLat(center).addTo(map);
