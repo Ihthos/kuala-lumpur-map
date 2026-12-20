@@ -23,13 +23,39 @@ const el = (tag, cls, text) => {
 const message = text => $('map-message').textContent = text;
 const getCategory = id => categories.find(item => item.id === id) || categories.at(-1);
 const hasPin = place => Number.isFinite(place.lat) && Number.isFinite(place.lng);
+const BDT_RATE = 29.76;
+const fmtNum = value => Math.round(value).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+const bdtRound = value => Math.round(value * BDT_RATE / 10) * 10;
+const priceLevelKeys = ['cheap','cheap','moderate','pricey','expensive'];
+function priceInfo(place){
+  if(!Number.isFinite(place.priceLevel))return null;
+  const [lo,hi]=place.priceMYR||[0,0];
+  const basis=place.priceBasis||'person';
+  const free=place.priceLevel===0||hi===0;
+  const range=free?t('free'):`RM ${lo}–${hi} · ৳${fmtNum(bdtRound(lo))}–${fmtNum(bdtRound(hi))}`;
+  const basisLabel=free?'':t(basis==='night'?'perNight':basis==='entry'?'entry':'perPerson');
+  const levelLabel=free?t('free'):t(priceLevelKeys[place.priceLevel]||'moderate');
+  return {level:place.priceLevel,free,range,basisLabel,levelLabel};
+}
+function priceNode(place,compact=false){
+  const info=priceInfo(place);
+  if(!info)return null;
+  const node=el('span',compact?'price-inline':'price-meter');
+  const bars=el('span','price-bars');bars.setAttribute('aria-hidden','true');
+  for(let i=1;i<=4;i++){const bar=el('i');if(i<=info.level)bar.classList.add('on');bars.append(bar);}
+  node.append(bars,el('span','price-text',info.range));
+  if(!compact&&info.basisLabel)node.append(el('small','price-basis',info.basisLabel));
+  node.setAttribute('aria-label',`${t('priceGeneral')}: ${info.levelLabel}${info.free?'':', '+info.range+(info.basisLabel?' · '+info.basisLabel:'')}`);
+  node.title=`${t('priceGeneral')}: ${info.levelLabel}`;
+  return node;
+}
 const hay = place => `${place.type || ''} ${place.name || ''} ${place.description || ''}`.toLowerCase();
 const subcategoryDefs = {
   food: [
     {id:'dessert', emoji:'🍨', en:'Dessert', ms:'Pencuci mulut', test:p=>/dessert|ice cream|soft serve|quesillo|kunafa|pudding|patisserie/i.test(hay(p))},
     {id:'cafe', emoji:'☕', en:'Cafés', ms:'Kafe', test:p=>/cafe|coffee|tea house|bakery|boulangerie|kopitiam/i.test(hay(p))},
-    {id:'dinner', emoji:'🍽️', en:'Lunch & dinner', ms:'Makan tengah hari & malam', test:p=>/restaurant|dining/i.test(p.type||'')},
-    {id:'street', emoji:'🌯', en:'Street food', ms:'Makanan jalanan', test:p=>/street food|food street|snack|kiosk/i.test(hay(p))},
+    {id:'dinner', emoji:'🍽️', en:'Lunch & dinner', ms:'Makan tengah hari & malam', test:p=>/restaurant|dining|steakhouse|modern/i.test(p.type||'')},
+    {id:'street', emoji:'🌯', en:'Street food', ms:'Makanan jalanan', test:p=>/street food|food street|snack|kiosk|hawker/i.test(hay(p))},
     {id:'noodles', emoji:'🍜', en:'Noodles', ms:'Mi', test:p=>/noodle|mee tarik|hokkien|ramen|laksa|\bmee\b/i.test(hay(p))},
     {id:'seafood', emoji:'🐟', en:'Seafood', ms:'Makanan laut', test:p=>/seafood|grill fish|\bfish\b|prawn|crab|oyster|squid/i.test(hay(p))},
     {id:'grill', emoji:'🥩', en:'Grill & steak', ms:'Panggang & stik', test:p=>/grill|steak|bbq|barbecue|wagyu/i.test(hay(p))},
@@ -129,6 +155,7 @@ function externalLink(text, url) {
 function detailContent(place) {
   const body=el('div','place-details');
   body.append(el('strong','',place.name),el('small','',placeType(place)));
+  const price=priceNode(place);if(price)body.append(price);
   if(place.description) body.append(el('p','',language==='ms'&&place.descriptionMs ? place.descriptionMs : place.description));
   if(place.address) body.append(el('p','address',place.address));
   if(place.precision && place.precision!=='venue') {
@@ -190,7 +217,7 @@ function renderPlaces(keepPopup=false) {
   $('place-count').textContent=filtered.length+' '+t(filtered.length===1?'place':'places');
   if(!keepPopup)activePopup?.remove();
   filteredPlaces=filtered;renderMarkers();
-  if(keepPopup&&activePopup&&openPlaceRef&&hasPin(openPlaceRef))activePopup.setDOMContent(detailContent(openPlaceRef));
+  if(keepPopup===true&&activePopup&&openPlaceRef&&hasPin(openPlaceRef))activePopup.setDOMContent(detailContent(openPlaceRef));
   const results=$('results');results.replaceChildren();
   if(!filtered.length){
     const empty=el('div','empty');
@@ -202,6 +229,7 @@ function renderPlaces(keepPopup=false) {
     const row=el('button','place-row');row.type='button';row.dataset.placeId=place.id;
     const dot=el('span','list-emoji',placeEmoji(place));
     const name=el('span');name.append(el('strong','',place.name),el('small','',placeType(place)+(hasPin(place)?'':' · '+t('unresolved'))));
+    const price=priceNode(place,true);if(price)name.append(price);
     row.append(dot,name);results.append(row);
     row.addEventListener('click',()=>openPlace(place));
   });
@@ -212,6 +240,12 @@ function categoryEmoji(id){
 function placeEmoji(place){
   const type=(place.type||'').toLowerCase(),name=place.name.toLowerCase();
   if(place.category==='food'){
+    if(/nasi lemak/.test(type+' '+name))return '🍚';
+    if(/dim sum/.test(type+' '+name))return '🥟';
+    if(/porridge/.test(type+' '+name))return '🥣';
+    if(/hawker/.test(type+' '+name))return '🍢';
+    if(/steak/.test(type+' '+name))return '🥩';
+    if(/banana leaf|nasi kandar/.test(type+' '+name))return '🍛';
     if(/dessert|kunafa|quesillo|ice cream/.test(type+' '+name))return '🍨';
     if(/coffee|cafe|kopitiam|tea house/.test(type+' '+name))return /tea house/.test(type)?'🍵':'☕';
     if(/bakery|boulangerie|bread|bakehouse/.test(type+' '+name))return '🥐';
@@ -337,7 +371,7 @@ function styleMap(style){
 async function checkedJSON(url){const response=await fetch(url);if(!response.ok)throw Error(response.status+' '+url);return response.json();}
 async function init(){
   renderCategories();renderPlaces();
-  $('search').addEventListener('input',renderPlaces);
+  $('search').addEventListener('input',()=>renderPlaces('keep'));
   $('fit-city').addEventListener('click',showCity);
   $('locate-map').addEventListener('click',startGps);
   $('gps-stop').addEventListener('click',stopGps);

@@ -45,7 +45,13 @@
       20
     ],
     "descriptionMs": "Pemandangan latar langit, dek tinjau dan foto malam; turut kelihatan secara kebetulan dalam beberapa klip.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "entry",
+    "priceMYR": [
+      80,
+      98
+    ]
   },
   {
     "id": "MY-002",
@@ -83,7 +89,13 @@
       20
     ],
     "descriptionMs": "Air pancut malam dan pemandangan menara.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-003",
@@ -117,7 +129,13 @@
       20
     ],
     "descriptionMs": "Pusat beli-belah di bawah menara.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-004",
@@ -141,7 +159,13 @@
       2
     ],
     "descriptionMs": "Tempat duduk dengan pemandangan menara; Reel menyebut perbelanjaan minimum, semak sebelum menempah.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "person",
+    "priceMYR": [
+      60,
+      120
+    ]
   },
   {
     "id": "MY-005",
@@ -167,7 +191,13 @@
       13
     ],
     "descriptionMs": "Mercu tanda di latar belakang atau kelihatan secara kebetulan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-006",
@@ -191,7 +221,13 @@
       13
     ],
     "descriptionMs": "Salji buatan ditunjukkan; semak masa acara bermusim.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-008",
@@ -223,7 +259,13 @@
       40
     ],
     "descriptionMs": "Kuil Cina dan pemandangan bandar.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-009",
@@ -251,7 +293,13 @@
       38
     ],
     "descriptionMs": "Pemandangan latar langit.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "entry",
+    "priceMYR": [
+      52,
+      105
+    ]
   },
   {
     "id": "MY-010",
@@ -277,7 +325,13 @@
       12
     ],
     "descriptionMs": "Laluan pejalan kaki di kanopi hutan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      10
+    ]
   },
   {
     "id": "MY-011",
@@ -313,7 +367,13 @@
       19
     ],
     "descriptionMs": "Beli-belah, hiburan malam dan lintasan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-012",
@@ -355,7 +415,13 @@
       50
     ],
     "descriptionMs": "Makanan jalanan dan hiburan malam.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      5,
+      15
+    ]
   },
   {
     "id": "MY-013",
@@ -393,7 +459,13 @@
       50
     ],
     "descriptionMs": "Pasar, makanan dan jalan yang cantik untuk bergambar.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-014",
@@ -423,7 +495,13 @@
       17
     ],
     "descriptionMs": "Mural dan lorong yang dipulihkan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-015",
@@ -457,7 +535,13 @@
       50
     ],
     "descriptionMs": "Jambatan pejalan kaki bercahaya.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-016",
@@ -495,7 +579,13 @@
       43
     ],
     "descriptionMs": "Kraf, seni dan cenderamata.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-017",
@@ -523,7 +613,13 @@
       40
     ],
     "descriptionMs": "Dataran kemerdekaan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-018",
@@ -557,7 +653,13 @@
       19
     ],
     "descriptionMs": "Seni bina bersejarah dan foto waktu petang.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-019",
@@ -581,7 +683,13 @@
       12
     ],
     "descriptionMs": "Berjalan dan bergambar di tebing sungai bersejarah.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-020",
@@ -607,7 +715,13 @@
       12
     ],
     "descriptionMs": "Semak akses pelawat dan peraturan pakaian.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-021",
@@ -631,7 +745,13 @@
       12
     ],
     "descriptionMs": "Seni dan seni bina Islam.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "entry",
+    "priceMYR": [
+      10,
+      20
+    ]
   },
   {
     "id": "MY-022",
@@ -655,7 +775,13 @@
       5
     ],
     "descriptionMs": "Terowong Million Dollar.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-023",
@@ -679,7 +805,13 @@
       12
     ],
     "descriptionMs": "Kuil Hindu bersejarah.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-024",
@@ -703,7 +835,13 @@
       12
     ],
     "descriptionMs": "Makanan India dan beli-belah.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-025",
@@ -727,7 +865,13 @@
       12
     ],
     "descriptionMs": "Kuil Hindu di Brickfields.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-026",
@@ -751,7 +895,13 @@
       12
     ],
     "descriptionMs": "Kejiranan tradisional.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-027",
@@ -775,7 +925,13 @@
       6
     ],
     "descriptionMs": "Makanan dan kawasan kejiranan tempatan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-028",
@@ -801,7 +957,13 @@
       50
     ],
     "descriptionMs": "Rumah kedai yang dipulihkan dan hiburan malam.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      30,
+      60
+    ]
   },
   {
     "id": "MY-029",
@@ -833,7 +995,13 @@
       50
     ],
     "descriptionMs": "Bekas pawagam dengan perniagaan kreatif.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-030",
@@ -863,7 +1031,13 @@
       50
     ],
     "descriptionMs": "Kedai buku bertingkat di REXKL.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-031",
@@ -889,7 +1063,13 @@
       28
     ],
     "descriptionMs": "Studio dan kafe.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-032",
@@ -923,7 +1103,13 @@
       50
     ],
     "descriptionMs": "Pusat beli-belah, kafe dan Tokyo Street.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-033",
@@ -947,7 +1133,13 @@
       48
     ],
     "descriptionMs": "Zon beli-belah bertema Jepun.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-034",
@@ -973,7 +1165,13 @@
       19
     ],
     "descriptionMs": "Space & Time Cube berada di dalam atau berkaitan dengan pusat beli-belah ini; semak tingkatnya.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-035",
@@ -997,7 +1195,13 @@
       12
     ],
     "descriptionMs": "Seni digital dan pengalaman imersif.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      45,
+      60
+    ]
   },
   {
     "id": "MY-036",
@@ -1021,7 +1225,13 @@
       5
     ],
     "descriptionMs": "Seni digital imersif.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      45,
+      60
+    ]
   },
   {
     "id": "MY-037",
@@ -1051,7 +1261,13 @@
       36
     ],
     "descriptionMs": "Kedai runcit dan kawasan hijau di atas bumbung.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-038",
@@ -1077,7 +1293,13 @@
       27
     ],
     "descriptionMs": "Pencakar langit; Reel #27 menamakan lokasi bufet.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-039",
@@ -1101,7 +1323,13 @@
       2
     ],
     "descriptionMs": "Pusat beli-belah bersebelahan Lucentia.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-040",
@@ -1125,7 +1353,13 @@
       2
     ],
     "descriptionMs": "Penginapan dan kolam renang pencipta kandungan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "night",
+    "priceMYR": [
+      200,
+      450
+    ]
   },
   {
     "id": "MY-041",
@@ -1149,7 +1383,13 @@
       38
     ],
     "descriptionMs": "Disebut dalam kapsyen; semak hartanah atau cawangan sebenar.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "night",
+    "priceMYR": [
+      200,
+      450
+    ]
   },
   {
     "id": "MY-042",
@@ -1173,7 +1413,13 @@
       38
     ],
     "descriptionMs": "Kata kunci kapsyen; belum disahkan sebagai tempat lawatan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-043",
@@ -1197,7 +1443,13 @@
       50
     ],
     "descriptionMs": "Disebut pada 0:06, pemandangan bandar waktu malam.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "person",
+    "priceMYR": [
+      40,
+      90
+    ]
   },
   {
     "id": "MY-044",
@@ -1221,7 +1473,13 @@
       50
     ],
     "descriptionMs": "Kelihatan bertentangan Pavilion secara kebetulan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-045",
@@ -1249,7 +1507,13 @@
       43
     ],
     "descriptionMs": "Hidangan kafe dan pastri; #9 menyebut harga lama. Laman rasmi menyatakan cawangan asal Dataran Merdeka telah ditutup; Medan Pasar dan Jalan Ampang dibuka. Pin berhampiran kedai Medan Pasar, bukan pintu masuk yang disahkan.",
-    "branchStatusMs": "Alternatif semasa; cawangan asal Reel belum disahkan"
+    "branchStatusMs": "Alternatif semasa; cawangan asal Reel belum disahkan",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      12,
+      30
+    ]
   },
   {
     "id": "MY-046",
@@ -1277,7 +1541,13 @@
       17
     ],
     "descriptionMs": "Kafe bertema; matcha ditonjolkan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      15,
+      30
+    ]
   },
   {
     "id": "MY-047",
@@ -1301,7 +1571,13 @@
       9
     ],
     "descriptionMs": "Pencuci mulut coklat; cawangan perlu disahkan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      8,
+      20
+    ]
   },
   {
     "id": "MY-048",
@@ -1329,7 +1605,13 @@
       11
     ],
     "descriptionMs": "Shawarma tular.",
-    "branchStatusMs": "Kemungkinan cawangan WOLO; terdapat cawangan lain"
+    "branchStatusMs": "Kemungkinan cawangan WOLO; terdapat cawangan lain",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      8,
+      18
+    ]
   },
   {
     "id": "MY-049",
@@ -1355,7 +1637,13 @@
       34
     ],
     "descriptionMs": "Kentang goreng di Bukit Bintang. Pin mercu tanda berdekatan; lokasi kios mungkin berubah.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      5,
+      12
+    ]
   },
   {
     "id": "MY-050",
@@ -1385,7 +1673,13 @@
       34
     ],
     "descriptionMs": "Roti leper daging lembu.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      5,
+      12
+    ]
   },
   {
     "id": "MY-051",
@@ -1409,7 +1703,13 @@
       11
     ],
     "descriptionMs": "Puding karamel; gerai tanpa nama dalam #4 tidak dianggap sama. Pin anggaran kawasan berjalan kaki, bukan kedudukan gerai tetap.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      8,
+      18
+    ]
   },
   {
     "id": "MY-052",
@@ -1433,7 +1733,13 @@
       11
     ],
     "descriptionMs": "Mi di Jalan Sultan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      20
+    ]
   },
   {
     "id": "MY-054",
@@ -1459,7 +1765,13 @@
       8
     ],
     "descriptionMs": "Bakeri dan kafe; sahkan cawangan yang sama dalam #8.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      12,
+      30
+    ]
   },
   {
     "id": "MY-055",
@@ -1483,7 +1795,13 @@
       8
     ],
     "descriptionMs": "Aiskrim lembut; cawangan perlu disahkan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      8,
+      18
+    ]
   },
   {
     "id": "MY-056",
@@ -1507,7 +1825,13 @@
       8
     ],
     "descriptionMs": "Bahagian hadapan kedai.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      20
+    ]
   },
   {
     "id": "MY-057",
@@ -1531,7 +1855,13 @@
       6
     ],
     "descriptionMs": "Kopi.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      12,
+      30
+    ]
   },
   {
     "id": "MY-058",
@@ -1555,7 +1885,13 @@
       6
     ],
     "descriptionMs": "Kopi dan sarapan lewat pagi.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      20,
+      40
+    ]
   },
   {
     "id": "MY-059",
@@ -1579,7 +1915,13 @@
       6
     ],
     "descriptionMs": "Bar koktel di Chinatown.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "person",
+    "priceMYR": [
+      40,
+      90
+    ]
   },
   {
     "id": "MY-060",
@@ -1603,7 +1945,13 @@
       6
     ],
     "descriptionMs": "Bar koktel.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "person",
+    "priceMYR": [
+      40,
+      90
+    ]
   },
   {
     "id": "MY-061",
@@ -1627,7 +1975,13 @@
       3
     ],
     "descriptionMs": "Papan tanda kelihatan berhampiran Jalan Alor.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      25,
+      50
+    ]
   },
   {
     "id": "MY-062",
@@ -1653,7 +2007,13 @@
       18
     ],
     "descriptionMs": "Kafe bertema beruang teddy.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      15,
+      35
+    ]
   },
   {
     "id": "MY-063",
@@ -1677,7 +2037,13 @@
       18
     ],
     "descriptionMs": "Cadangan dalam kapsyen.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      20
+    ]
   },
   {
     "id": "MY-064",
@@ -1701,7 +2067,13 @@
       12
     ],
     "descriptionMs": "Makanan India di Brickfields.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      25
+    ]
   },
   {
     "id": "MY-065",
@@ -1727,7 +2099,13 @@
       28
     ],
     "descriptionMs": "Roti masam dan kopi.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      12,
+      25
+    ]
   },
   {
     "id": "MY-066",
@@ -1751,7 +2129,13 @@
       15
     ],
     "descriptionMs": "Bangunan Zhongshan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      12,
+      30
+    ]
   },
   {
     "id": "MY-067",
@@ -1775,7 +2159,13 @@
       21
     ],
     "descriptionMs": "Pilihan harga berpatutan dengan pemandangan menara; semak cawangan sebenar.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      25
+    ]
   },
   {
     "id": "MY-068",
@@ -1799,7 +2189,13 @@
       24
     ],
     "descriptionMs": "Kopitiam Hainan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      20
+    ]
   },
   {
     "id": "MY-069",
@@ -1823,7 +2219,13 @@
       24
     ],
     "descriptionMs": "Mi Hokkien goreng arang.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      20
+    ]
   },
   {
     "id": "MY-070",
@@ -1847,7 +2249,13 @@
       24
     ],
     "descriptionMs": "Cenderamata moden buatan tempatan; semak cawangan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-071",
@@ -1871,7 +2279,13 @@
       27
     ],
     "descriptionMs": "Bufet Jepun; Reel mendakwa harga dari RM39.80++.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "person",
+    "priceMYR": [
+      60,
+      120
+    ]
   },
   {
     "id": "MY-072",
@@ -1895,7 +2309,13 @@
       28
     ],
     "descriptionMs": "Kafe di pintu masuk REXKL.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      12,
+      30
+    ]
   },
   {
     "id": "MY-073",
@@ -1919,7 +2339,13 @@
       28
     ],
     "descriptionMs": "Teh herba.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      25
+    ]
   },
   {
     "id": "MY-074",
@@ -1943,7 +2369,13 @@
       28
     ],
     "descriptionMs": "Restoran medan selera.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      15,
+      30
+    ]
   },
   {
     "id": "MY-075",
@@ -1969,7 +2401,13 @@
       35
     ],
     "descriptionMs": "Pakaian batik; #35 mungkin menunjukkan cawangan lain.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-076",
@@ -1993,7 +2431,13 @@
       28
     ],
     "descriptionMs": "Pencuci mulut di BookXcess/REXKL.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      20,
+      40
+    ]
   },
   {
     "id": "MY-077",
@@ -2017,7 +2461,13 @@
       28
     ],
     "descriptionMs": "Magnet potret yang dilukis tangan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-078",
@@ -2041,7 +2491,13 @@
       30
     ],
     "descriptionMs": "Bufet.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 4,
+    "priceBasis": "person",
+    "priceMYR": [
+      120,
+      200
+    ]
   },
   {
     "id": "MY-079",
@@ -2067,7 +2523,13 @@
       36
     ],
     "descriptionMs": "Spa kepala dan rawatan wajah hidro; Reel #36 menyebut RM495 ahli/RM550 bukan ahli.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 4,
+    "priceBasis": "person",
+    "priceMYR": [
+      250,
+      550
+    ]
   },
   {
     "id": "MY-080",
@@ -2091,7 +2553,13 @@
       34
     ],
     "descriptionMs": "Snek tular; sahkan lokasi kedai sebenar.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      5,
+      15
+    ]
   },
   {
     "id": "MY-081",
@@ -2115,7 +2583,13 @@
       34
     ],
     "descriptionMs": "Pencuci mulut kunafa.",
-    "branchStatusMs": "Cawangan calon 1; cawangan sebenar Reel belum disahkan"
+    "branchStatusMs": "Cawangan calon 1; cawangan sebenar Reel belum disahkan",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      8,
+      18
+    ]
   },
   {
     "id": "MY-082",
@@ -2139,7 +2613,13 @@
       35
     ],
     "descriptionMs": "Fesyen batik; cawangan perlu disahkan.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-083",
@@ -2163,7 +2643,13 @@
       35
     ],
     "descriptionMs": "Fesyen batik; cawangan perlu disahkan. Kedai dalam talian rasmi: https://www.capkucingkaya.com/",
-    "branchStatusMs": "Jenama dikenal pasti; premis fizikal belum disahkan"
+    "branchStatusMs": "Jenama dikenal pasti; premis fizikal belum disahkan",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-084",
@@ -2187,7 +2673,13 @@
       42
     ],
     "descriptionMs": "Kek pisang dibakar dengan kayu api; keluaran terhad dan prapesanan disebut.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      25
+    ]
   },
   {
     "id": "MY-085",
@@ -2211,7 +2703,13 @@
       43
     ],
     "descriptionMs": "Kawasan berjalan kaki Pasar Seni.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      12,
+      30
+    ]
   },
   {
     "id": "MY-086",
@@ -2237,7 +2735,13 @@
       50
     ],
     "descriptionMs": "Disebut dalam kapsyen dan bahagian hadapan kelihatan. Pin berhampiran nombor jalan 138–140; lokasi bangunan sebenar belum disahkan secara bebas.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 3,
+    "priceBasis": "person",
+    "priceMYR": [
+      40,
+      90
+    ]
   },
   {
     "id": "MY-087",
@@ -2261,7 +2765,13 @@
       15
     ],
     "descriptionMs": "Kedai berkaitan kawasan Sultan Abdul Samad; sahkan lokasi tepat.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-088",
@@ -2285,7 +2795,13 @@
       22
     ],
     "descriptionMs": "Hashtag kapsyen; cawangan sebenar perlu disahkan secara visual. Cawangan ANSA Hotel dikenal pasti dalam Reel #22; pin untuk bangunan hotel.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-089",
@@ -2309,7 +2825,13 @@
       41
     ],
     "descriptionMs": "Tip stesen kitar semula/beg, bukan lawatan biasa.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-090",
@@ -2333,7 +2855,13 @@
       41
     ],
     "descriptionMs": "Tip stesen kitar semula dan beg.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 0,
+    "priceBasis": "entry",
+    "priceMYR": [
+      0,
+      0
+    ]
   },
   {
     "id": "MY-098",
@@ -2361,6 +2889,396 @@
       19
     ],
     "descriptionMs": "Keretapi ke Batu Caves, sambungan bas ke Genting.",
-    "branchStatusMs": "Dikenal pasti"
+    "branchStatusMs": "Dikenal pasti",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      2,
+      15
+    ]
+  },
+  {
+    "id": "MY-099",
+    "name": "Nasi Lemak Wanjo",
+    "category": "food",
+    "type": "Malay restaurant",
+    "lat": 3.1624468,
+    "lng": 101.7044457,
+    "description": "Kampung Baru institution for nasi lemak and Malay sides; busy at lunch and dinner.",
+    "address": "8, Jalan Raja Muda Musa, Kampung Baru, 50300 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Nasi+Lemak+Wanjo+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Nasi+Lemak+Wanjo+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Nasi+Lemak+Wanjo+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Institusi Kampung Baru untuk nasi lemak dan lauk Melayu; sibuk waktu makan tengah hari dan malam.",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      8,
+      15
+    ]
+  },
+  {
+    "id": "MY-100",
+    "name": "Nasi Lemak Tanglin",
+    "category": "food",
+    "type": "Malay restaurant",
+    "lat": 3.144078,
+    "lng": 101.6906771,
+    "description": "Long-running nasi lemak stall near Lake Gardens; go early, it often sells out by lunch.",
+    "address": "Jalan Cenderasari, Tasik Perdana, 50480 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Nasi+Lemak+Tanglin+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Nasi+Lemak+Tanglin+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Nasi+Lemak+Tanglin+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Gerai nasi lemak lama berhampiran Tasik Perdana; datang awal kerana sering habis menjelang tengah hari.",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      7,
+      14
+    ]
+  },
+  {
+    "id": "MY-101",
+    "name": "Bunn Choon",
+    "category": "food",
+    "type": "Dim sum restaurant",
+    "lat": 3.1413522,
+    "lng": 101.6976066,
+    "description": "Old-school dim sum and egg tarts in Chinatown; a solid breakfast stop.",
+    "address": "3, Jalan Balai Polis, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Bunn+Choon+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Bunn+Choon+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Bunn+Choon+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Dim sum dan tart telur gaya lama di Chinatown; pilihan sarapan yang baik.",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      20
+    ]
+  },
+  {
+    "id": "MY-102",
+    "name": "Soong Kee",
+    "category": "food",
+    "type": "Noodle restaurant",
+    "lat": 3.1472769,
+    "lng": 101.6967915,
+    "description": "Beef noodles and pork balls since 1945; fast, cheap and central.",
+    "address": "86, Jalan Tun H.S. Lee, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Soong+Kee+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Soong+Kee+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Soong+Kee+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Mi daging dan bebola babi sejak 1945; pantas, murah dan terletak di pusat bandar.",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      18
+    ]
+  },
+  {
+    "id": "MY-103",
+    "name": "Hon Kee",
+    "category": "food",
+    "type": "Porridge restaurant",
+    "lat": 3.1443477,
+    "lng": 101.6978606,
+    "description": "Silky Cantonese porridge and raw fish slices in Chinatown.",
+    "address": "93, Jalan Hang Lekir, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Hon+Kee+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Hon+Kee+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Hon+Kee+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Bubur Kantonis lembut dan hirisan ikan mentah di Chinatown.",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      8,
+      15
+    ]
+  },
+  {
+    "id": "MY-104",
+    "name": "ICC Pudu",
+    "category": "food",
+    "type": "Hawker centre",
+    "lat": 3.1380458,
+    "lng": 101.7143711,
+    "description": "Two-floor hawker centre holding many of the old Imbi stalls; best before noon.",
+    "address": "Jalan Kijang, Pudu, 55100 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=ICC+Pudu+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=ICC+Pudu+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=ICC+Pudu+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Pusat penjaja dua tingkat dengan banyak gerai lama Imbi; terbaik sebelum tengah hari.",
+    "priceLevel": 1,
+    "priceBasis": "person",
+    "priceMYR": [
+      8,
+      20
+    ]
+  },
+  {
+    "id": "MY-105",
+    "name": "Lot 10 Hutong",
+    "category": "food",
+    "type": "Hawker food court",
+    "lat": 3.1469293,
+    "lng": 101.7118546,
+    "description": "Air-conditioned hawker hall gathering well-known KL stalls.",
+    "address": "Lot 10, 50, Jalan Sultan Ismail, Bukit Bintang, 50250 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Lot+10+Hutong+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Lot+10+Hutong+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Lot+10+Hutong+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Medan penjaja berhawa dingin yang menghimpunkan gerai terkenal KL.",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      12,
+      25
+    ]
+  },
+  {
+    "id": "MY-106",
+    "name": "Yut Kee",
+    "category": "food",
+    "type": "Hainanese restaurant",
+    "lat": 3.1564828,
+    "lng": 101.7003022,
+    "description": "Hainanese kopitiam known for roti babi, chicken chop and kaya toast.",
+    "address": "1, Jalan Kamunting, Chow Kit, 50300 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Yut+Kee+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Yut+Kee+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Yut+Kee+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Kopitiam Hainan terkenal dengan roti babi, chicken chop dan roti kaya.",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      15,
+      30
+    ]
+  },
+  {
+    "id": "MY-107",
+    "name": "Chocha Foodstore",
+    "category": "food",
+    "type": "Modern Malaysian",
+    "lat": 3.1408565,
+    "lng": 101.6980974,
+    "description": "Modern Malaysian plates in a restored shophouse; good for dinner.",
+    "address": "156, Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chocha+Foodstore+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Chocha+Foodstore+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Chocha+Foodstore+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Hidangan Malaysia moden di rumah kedai lama; sesuai untuk makan malam.",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      30,
+      60
+    ]
+  },
+  {
+    "id": "MY-108",
+    "name": "Devi's Corner",
+    "category": "food",
+    "type": "Banana leaf restaurant",
+    "lat": 3.1286395,
+    "lng": 101.6692782,
+    "description": "Bangsar banana-leaf curry house; cheap, fast and usually busy.",
+    "address": "14, Lorong Ara Kiri 1, Lucky Garden, Bangsar, 59100 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Devi%27s+Corner+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Devi%27s+Corner+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Devi%27s+Corner+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Kedai kari daun pisang Bangsar; murah, pantas dan biasanya sibuk.",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      12,
+      25
+    ]
+  },
+  {
+    "id": "MY-109",
+    "name": "Nasi Kandar Pelita",
+    "category": "food",
+    "type": "Nasi kandar restaurant",
+    "lat": 3.1578979,
+    "lng": 101.7083725,
+    "description": "24-hour nasi kandar with curry, fried chicken and roti canai.",
+    "address": "113, Jalan Ampang, 50450 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Nasi+Kandar+Pelita+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Nasi+Kandar+Pelita+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Nasi+Kandar+Pelita+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Nasi kandar 24 jam dengan kari, ayam goreng dan roti canai.",
+    "priceLevel": 2,
+    "priceBasis": "person",
+    "priceMYR": [
+      10,
+      25
+    ]
+  },
+  {
+    "id": "MY-110",
+    "name": "Restoran Rebung Chef Ismail",
+    "category": "food",
+    "type": "Malay buffet",
+    "lat": 3.147779,
+    "lng": 101.6870717,
+    "description": "Chef Ismail's Malay buffet; a broad introduction to kampung cooking.",
+    "address": "5-2, Jalan Tanglin, 50480 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Restoran+Rebung+Chef+Ismail+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Restoran+Rebung+Chef+Ismail+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Restoran+Rebung+Chef+Ismail+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Bufet Melayu Chef Ismail; pengenalan menyeluruh kepada masakan kampung.",
+    "priceLevel": 3,
+    "priceBasis": "person",
+    "priceMYR": [
+      60,
+      90
+    ]
+  },
+  {
+    "id": "MY-111",
+    "name": "The Steakhouse",
+    "category": "food",
+    "type": "Steakhouse",
+    "lat": 3.1474623,
+    "lng": 101.7081946,
+    "description": "Changkat steakhouse for grilled beef and classic sides.",
+    "address": "Changkat Bukit Bintang, 50200 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=The+Steakhouse+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=The+Steakhouse+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=The+Steakhouse+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Restoran stik di Changkat untuk daging panggang dan hidangan sampingan klasik.",
+    "priceLevel": 3,
+    "priceBasis": "person",
+    "priceMYR": [
+      80,
+      150
+    ]
+  },
+  {
+    "id": "MY-112",
+    "name": "Bijan",
+    "category": "food",
+    "type": "Fine Malay dining",
+    "lat": 3.1483924,
+    "lng": 101.7059707,
+    "description": "Refined Malay dining in a garden setting; book for dinner.",
+    "address": "3, Jalan Ceylon, Bukit Bintang, 50200 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Bijan+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Bijan+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Bijan+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Santapan Melayu halus dalam suasana taman; tempah untuk makan malam.",
+    "priceLevel": 4,
+    "priceBasis": "person",
+    "priceMYR": [
+      120,
+      200
+    ]
+  },
+  {
+    "id": "MY-113",
+    "name": "Dewakan",
+    "category": "food",
+    "type": "Fine dining",
+    "lat": 3.1547191,
+    "lng": 101.7185049,
+    "description": "Tasting-menu fine dining built on Malaysian ingredients; book well ahead.",
+    "address": "Level 48, Skyviews, Naza Tower, Persiaran KLCC, 50088 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dewakan+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Dewakan+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Dewakan+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Santapan mewah menu degustasi berasaskan bahan Malaysia; tempah jauh lebih awal.",
+    "priceLevel": 4,
+    "priceBasis": "person",
+    "priceMYR": [
+      350,
+      500
+    ]
+  },
+  {
+    "id": "MY-114",
+    "name": "Marini's on 57",
+    "category": "food",
+    "type": "Rooftop restaurant",
+    "lat": 3.1564081,
+    "lng": 101.7114459,
+    "description": "Rooftop bar and Italian restaurant with Petronas Towers views.",
+    "address": "Level 57, Menara 3 Petronas, Persiaran KLCC, 50088 Kuala Lumpur",
+    "precision": "venue",
+    "branchStatus": "identified",
+    "verification": "OpenStreetMap venue pin",
+    "mapSearchUrl": "https://www.google.com/maps/search/?api=1&query=Marini%27s+on+57+Kuala+Lumpur",
+    "coordinateSource": "https://www.openstreetmap.org/search?query=Marini%27s+on+57+Kuala+Lumpur",
+    "addressSource": "https://www.openstreetmap.org/search?query=Marini%27s+on+57+Kuala+Lumpur",
+    "reels": [],
+    "descriptionMs": "Bar bumbung dan restoran Itali dengan pemandangan Menara Petronas.",
+    "priceLevel": 4,
+    "priceBasis": "person",
+    "priceMYR": [
+      150,
+      300
+    ]
   }
 ]
