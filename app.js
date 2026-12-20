@@ -32,7 +32,7 @@ function priceInfo(place){
   const [lo,hi]=place.priceMYR||[0,0];
   const basis=place.priceBasis||'person';
   const free=place.priceLevel===0||hi===0;
-  const range=free?t('free'):`RM ${lo}–${hi} · ৳${fmtNum(bdtRound(lo))}–${fmtNum(bdtRound(hi))}`;
+  const range=free?t('free'):`≈ RM ${lo}–${hi} · ৳${fmtNum(bdtRound(lo))}–${fmtNum(bdtRound(hi))}`;
   const basisLabel=free?'':t(basis==='night'?'perNight':basis==='entry'?'entry':'perPerson');
   const levelLabel=free?t('free'):t(priceLevelKeys[place.priceLevel]||'moderate');
   return {level:place.priceLevel,free,range,basisLabel,levelLabel};
