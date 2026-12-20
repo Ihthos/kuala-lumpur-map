@@ -26,7 +26,8 @@ const hasPin = place => Number.isFinite(place.lat) && Number.isFinite(place.lng)
 
 function showCity() {
   gpsFollowing=false; activePopup?.remove();
-  map?.fitBounds(cityBounds,{padding:12, duration:650, pitch:0, bearing:0});
+  const panelOpen=$('places-panel').classList.contains('is-open')&&matchMedia('(min-width:691px)').matches;
+  map?.fitBounds(cityBounds,{padding:{top:12,bottom:12,left:panelOpen?386:12,right:12}, duration:650, pitch:0, bearing:0});
 }
 function renderCategories() {
   $('categories').replaceChildren(...categories.map(item => {
